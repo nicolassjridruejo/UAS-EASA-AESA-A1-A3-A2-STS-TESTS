@@ -49,3 +49,9 @@ body[data-view=quiz] .shell{display:block;max-width:850px;margin:auto;padding-to
  #courses .coursebtn b{font-size:clamp(.81rem,3.7vw,1.05rem);white-space:nowrap}
 }
 @media(prefers-reduced-motion:reduce){*,*:after,*:before{animation:none!important;transition:none!important}}
+/* Keep controls above the image tint, including at the narrowest widths. */
+#courseHeading:before{display:none}
+#courseHeading .scene-viewport:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#081218f5 0%,#081218aa 36%,transparent 73%)}
+#courseHeading .scene-open .scene-expand{z-index:7}
+@media (max-width:760px){#courseHeading .scene-viewport:after{background:linear-gradient(90deg,#081218e0 0%,#08121877 37%,transparent 70%)}}
+

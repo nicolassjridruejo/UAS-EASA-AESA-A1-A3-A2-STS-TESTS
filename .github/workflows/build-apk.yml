@@ -56,6 +56,16 @@ jobs:
         with:
           name: Aula-UAS-HTML
           path: Aula-UAS.html
+      - name: Smoke test offline HTML in Chrome
+        run: |
+          npm install --no-save --ignore-scripts playwright-core@1.55.1
+          node tests/mobile.cjs
+      - name: Mobile and desktop previews
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Flight-Deck-screens
+          path: screen-*.png
       - name: Build APK
         run: gradle --no-daemon :app:assembleDebug
       - name: Verify packaged application
