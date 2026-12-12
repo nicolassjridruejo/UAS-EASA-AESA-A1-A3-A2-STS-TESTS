@@ -1,0 +1,985 @@
+{
+  "version": "3.0.0",
+  "date": "2026-09-07",
+  "sources": {
+    "sts": {
+      "title": "Syllabus STS · AESA, edición 2",
+      "url": "https://www.seguridadaerea.gob.es/sites/default/files/Temario.examen.conocimientos.teoricos.Syllabus.pdf",
+      "kind": "official"
+    },
+    "rtf1": {
+      "title": "Radiofonista UAS · AESA, capítulo 1, junio 2026",
+      "url": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt10_ed_02_curso_de_radiofonista_rtf_uas_aesa_cap_1.pdf",
+      "kind": "official"
+    },
+    "rtf2": {
+      "title": "Radiofonista UAS · AESA, capítulo 2, junio 2026",
+      "url": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt11_ed_02_curso_de_radiofonista_rtf_uas_aesa_cap_2.pdf",
+      "kind": "official"
+    },
+    "rtf3": {
+      "title": "Radiofonista UAS · AESA, capítulo 3, junio 2026",
+      "url": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt12_ed_02_curso_de_radiofonista_rtf_uas_aesa_cap_3.pdf",
+      "kind": "official"
+    },
+    "rtf4": {
+      "title": "Radiofonista UAS · AESA, capítulo 4, junio 2026",
+      "url": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt13_ed_02_curso_de_radiofonista_rtf_uas_aesa_cap_4.pdf",
+      "kind": "official"
+    },
+    "rtf5": {
+      "title": "Radiofonista UAS · AESA, capítulo 5, junio 2026",
+      "url": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt14_ed_02_curso_de_radiofonista_rtf_uas_aesa_cap_5.pdf",
+      "kind": "official"
+    },
+    "rtf6": {
+      "title": "Radiofonista UAS · AESA, capítulo 6, junio 2026",
+      "url": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt15_ed_02_curso_de_radiofonista_rtf_uas_aesa_cap_6.pdf",
+      "kind": "official"
+    },
+    "rtf7": {
+      "title": "Radiofonista UAS · AESA, capítulo 7, junio 2026",
+      "url": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt22_ed_01_curso_de_radiofonista_rtf_uas_aesa_cap_7.pdf",
+      "kind": "official"
+    },
+    "a1": {
+      "title": "Curso A1/A3 · AESA, edición 12",
+      "url": "https://www.seguridadaerea.gob.es/sites/default/files/_Formacion.temario.completo.Ed12.pdf",
+      "kind": "official"
+    },
+    "a2": {
+      "title": "Curso A2 · AESA, edición 6",
+      "url": "https://www.seguridadaerea.gob.es/sites/default/files/FOR-UAS-P01-DT04_Ed.05_Formacion.Subcategoria.A2.pdf",
+      "kind": "official"
+    },
+    "reg": {
+      "title": "Reglamento (UE) 2019/947 · operaciones UAS",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2019/947",
+      "kind": "official"
+    },
+    "class": {
+      "title": "Reglamento (UE) 2019/945 · requisitos C0–C6",
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2019/945",
+      "kind": "official"
+    },
+    "rd": {
+      "title": "Real Decreto 517/2024 · texto consolidado",
+      "url": "https://www.boe.es/buscar/act.php?id=BOE-A-2024-11377",
+      "kind": "official"
+    },
+    "sera": {
+      "title": "Reglamento SERA · (UE) 923/2012",
+      "url": "https://eur-lex.europa.eu/eli/reg_impl/2012/923",
+      "kind": "official"
+    },
+    "pdra": {
+      "title": "EASA · evaluaciones de riesgo predefinidas",
+      "url": "https://www.easa.europa.eu/en/domains/drones-air-mobility/operating-drone/specific-category-civil-drones/predefined-risk-assessment-pdra",
+      "kind": "official"
+    },
+    "stsExam": {
+      "title": "AESA · formación y examen STS",
+      "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones/formacion-de-pilotos-a-distancia-de-uas-drones/formacion-de-pilotos-uas-drones-en-escenarios-estandar-europeos-sts",
+      "kind": "official"
+    },
+    "radioExam": {
+      "title": "AESA · formación y examen Radiofonista",
+      "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones/formacion-de-pilotos-a-distancia-de-uas-drones/formacion-en-radiofonista-uas",
+      "kind": "official"
+    },
+    "openExam": {
+      "title": "AESA · formación A1/A3 y A2",
+      "url": "https://www.seguridadaerea.gob.es/es/ambitos/drones/formacion-de-pilotos-a-distancia-de-uas-drones/formacion-de-pilotos-uas-drones-en-categoria-rabiertar",
+      "kind": "official"
+    },
+    "aip": {
+      "title": "ENAIRE · AIP España",
+      "url": "https://aip.enaire.es/AIP/",
+      "kind": "official"
+    },
+    "enaire": {
+      "title": "ENAIRE · zonas geográficas y coordinación UAS",
+      "url": "https://www.enaire.es/vuela_tu_dron/donde_puedes_volar_tu_dron/zonas_geograficas_de_enaire",
+      "kind": "official"
+    },
+    "aemet": {
+      "title": "AEMET · información aeronáutica",
+      "url": "https://www.aemet.es/es/eltiempo/prediccion/aeronautica",
+      "kind": "official"
+    },
+    "aepd": {
+      "title": "AEPD · Drones y protección de datos",
+      "url": "https://www.aepd.es/documento/guia-drones.pdf",
+      "kind": "official"
+    },
+    "public1": {
+      "title": "Studocu · preparación STS (muestra pública)",
+      "url": "https://www.studocu.com/es/quiz/preguntas-test-sts-drones/11640951",
+      "kind": "public"
+    },
+    "public2": {
+      "title": "Daypo · simulador Radiofonista (marzo 2026)",
+      "url": "https://www.daypo.com/simulador-examen-radiofonista-uas.html",
+      "kind": "public"
+    },
+    "public3": {
+      "title": "Daypo · preparación STS (marzo 2024)",
+      "url": "https://www.daypo.com/preparacion-examen-sts-drones.html",
+      "kind": "public"
+    },
+    "public4": {
+      "title": "Donodron · bancos de tests A1/A3, A2, STS y Radiofonista",
+      "url": "https://donodron.com/tests",
+      "kind": "public"
+    },
+    "public5": {
+      "title": "Daypo · Radiofonista UAS 1 (octubre 2024)",
+      "url": "https://www.daypo.com/radiofonista-uas-1.html",
+      "kind": "public"
+    },
+    "legacy": {
+      "title": "Tu entrenador A2 · 192 preguntas aportadas",
+      "url": "",
+      "kind": "legacy"
+    }
+  },
+  "topics": [
+    {
+      "id": "sts.1",
+      "course": "sts",
+      "title": "Reglamentación de la aviación",
+      "source": "sts",
+      "pages": "3–4",
+      "guide": "La categoría específica se utiliza cuando una operación no encaja en abierta, salvo que corresponda la categoría certificada. Sus vías incluyen autorización operacional (con evaluación de riesgos), declaración de un STS y facultades de un LUC. Un PDRA facilita una solicitud de autorización: no es una declaración STS.\nSTS-01: VLOS, UAS C5, zona terrestre controlada, incluso en entorno poblado. STS-02: BVLOS, C6, zona terrestre controlada íntegramente en entorno escasamente poblado. La altura general se mide respecto al punto más próximo de la superficie, no simplemente respecto al despegue.\nEl operador diseña procedimientos, delimita zonas y asigna personal competente. El piloto verifica condiciones y ejecuta el vuelo con seguridad. Una titulación teórica no sustituye la práctica del escenario, la declaración del operador ni las coordinaciones locales.\nConsulta en el syllabus las responsabilidades de operador, piloto y observador; en el Reglamento, las condiciones completas de UAS.STS-01 y UAS.STS-02. Las zonas geográficas y NOTAM pueden imponer restricciones adicionales. Las autorizaciones de otros Estados y las declaraciones transfronterizas tienen trámites distintos.",
+      "count": 54
+    },
+    {
+      "id": "sts.2",
+      "course": "sts",
+      "title": "Limitaciones del rendimiento humano",
+      "source": "sts",
+      "pages": "4–5",
+      "guide": "En BVLOS la pantalla ofrece información parcial: necesitas combinar telemetría, comunicaciones, meteorología y posición del tráfico. La consciencia situacional consiste en percibir, comprender y anticipar, no solo mirar la imagen de la cámara.\nSueño insuficiente, presión comercial, enfermedad, medicamentos y temperaturas extremas deterioran la atención y la toma de decisiones. Planifica descansos y un criterio de cancelación antes de la misión.\nEl barrido visual se hace por sectores de unos 10–15°, dejando tiempo para enfocar. El sol, la niebla, la lluvia, el contraste y la visión nocturna afectan a la detección. La automatización no elimina estas limitaciones.",
+      "count": 14
+    },
+    {
+      "id": "sts.3",
+      "course": "sts",
+      "title": "Procedimientos operacionales",
+      "source": "sts",
+      "pages": "5–6",
+      "guide": "La preparación une documentación, inspección del UAS, estado de baterías, meteorología, NOTAM, zona terrestre y reparto de tareas. Verifica el FTS, DRI y, para STS-02, la configuración y operatividad del geocaging según el fabricante.\nUna contingencia requiere aplicar los procedimientos previstos para recuperar condiciones seguras. Una emergencia puede exigir terminar el vuelo y activar el ERP. El criterio depende del peligro y del estado real, no solo del nombre de una alarma.\nEl ERP organiza personas, comunicaciones y respuesta externa. Define cómo notificar un fly-away, proteger a terceros, informar a ATS y coordinar asistencia cuando corresponda. Registra incidencias y mantenimiento después del vuelo.",
+      "count": 12
+    },
+    {
+      "id": "sts.4",
+      "course": "sts",
+      "title": "Mitigación del riesgo en aire",
+      "source": "sts",
+      "pages": "6–7",
+      "guide": "Una mitigación estratégica reduce el encuentro con tráfico antes del vuelo; una táctica actúa ante un conflicto durante la operación. Las medidas técnicas son funciones o equipos; las operacionales dependen de procedimientos y personas.\nSTS-01 se apoya en VLOS y ver y evitar. Un observador situado junto al piloto ayuda, pero no transfiere la responsabilidad del piloto. STS-02 exige vigilancia y comunicación compatibles con la distancia y el modo de operación.\nUn mapa, el DRI o un receptor ADS-B no muestran necesariamente todos los tráficos. Vigila también helicópteros, aviación ligera y operaciones de emergencia. Si aparece un peligro de colisión, interrumpe el vuelo de manera segura.",
+      "count": 11
+    },
+    {
+      "id": "sts.5",
+      "course": "sts",
+      "title": "Conocimientos generales del UAS",
+      "source": "sts",
+      "pages": "7–8",
+      "guide": "C5 y C6 tienen requisitos de clase que no se obtienen simplemente pegando una etiqueta. C5 se asocia a STS-01 y C6 a STS-02. Revisa la declaración UE de conformidad y el manual correspondiente a la configuración utilizada.\nGeoconsciencia: advierte de una posible infracción de límites. Geocaging: contiene la aeronave dentro del volumen configurado. FTS: termina el vuelo; en C6 debe ser independiente de la controladora y del geocaging. RTH no equivale a FTS.\nEl piloto debe conocer las indicaciones de calidad C2, altura, posición y velocidad aplicables. La IMU integra acelerómetros y giróscopos; GNSS, barómetro y otros sensores aportan información diferente.\nEn baterías, Ah mide carga, V tensión y Wh energía. Para elementos iguales, serie suma tensión y paralelo suma Ah. Una corriente teórica por C-rate no garantiza una autonomía segura. Usa límites del fabricante y reservas.",
+      "count": 66
+    },
+    {
+      "id": "sts.6",
+      "course": "sts",
+      "title": "Meteorología",
+      "source": "sts",
+      "pages": "8–10",
+      "guide": "Esta materia queda fuera de tu simulacro STS si ya tienes A2. Sigue disponible como repaso y comparte preguntas de meteorología con A2.\nAprende a relacionar presión, temperatura y densidad con el rendimiento. A presión constante, aire más caliente implica menor densidad. En montaña pueden coincidir baja densidad, viento, turbulencia y frío; no extrapoles la autonomía de una prueba al nivel del mar.\nLee dirección y velocidad del viento, ráfagas, visibilidad y evolución. METAR describe observaciones; SPECI es un informe especial; TAF es un pronóstico. Comprueba siempre la validez en UTC. El parte de un aeródromo no describe con exactitud todos los efectos locales.\nDistingue niebla de radiación y de advección, brisas diurnas/nocturnas, turbulencia mecánica, térmica y de estela. Compara previsión con observación local y fija criterios de interrupción.",
+      "count": 108
+    },
+    {
+      "id": "sts.7",
+      "course": "sts",
+      "title": "Rendimiento de vuelo del UAS",
+      "source": "sts",
+      "pages": "11",
+      "guide": "Exenta del examen STS para titulares de A2. La envolvente segura combina límites estructurales, ambientales y de control. MTOM es un límite máximo; las condiciones del día pueden obligar a despegar con una masa inferior.\nMantén el centro de gravedad dentro de los límites del fabricante y asegura la carga para toda la misión. El desplazamiento de líquidos o una carga que se mueve cambia el equilibrio. Un CG demasiado adelantado o atrasado puede agotar la autoridad de control.\nRotor, ala fija e híbrido tienen capacidades distintas: el ala fija necesita velocidad aerodinámica suficiente; un híbrido debe respetar las condiciones de transición. Ni una masa dentro del límite ni una batería llena garantizan por sí solas una operación segura.",
+      "count": 46
+    },
+    {
+      "id": "sts.8",
+      "course": "sts",
+      "title": "Mitigación del riesgo en tierra",
+      "source": "sts",
+      "pages": "11–12",
+      "guide": "Exenta del examen STS con A2, pero necesaria para planificar vuelos STS. La zona terrestre controlada incluye la proyección de la geografía de vuelo, la zona de contingencia y el margen de riesgo en tierra. No basta asegurar el punto de despegue.\nEl volumen operacional comprende geografía de vuelo y volumen de contingencia. El margen en tierra protege ante una salida de ese volumen. Para STS-01 no anclado se consulta la tabla reglamentaria de altura y masa; para STS-02 se utiliza la distancia tras la terminación indicada por el fabricante.\nEl operador controla los accesos con medios adecuados al entorno; el piloto comprueba que funciona en la práctica. STS-02 añade que la zona esté íntegramente en entorno escasamente poblado. Un paracaídas necesita altura y condiciones de despliegue suficientes.\nTabla STS-01 no anclado: para alturas máximas de 30, 60, 90 y 120 m, el margen mínimo es 10, 15, 20 y 25 m con MTOM hasta 10 kg; con MTOM superior a 10 kg es 20, 30, 45 y 60 m, respectivamente. Se añade a la zona de contingencia. Consulta siempre la tabla reglamentaria y los factores que puedan exigir más distancia.",
+      "count": 18
+    },
+    {
+      "id": "radio.1",
+      "course": "radio",
+      "title": "Espacio aéreo, ATS y coordinación",
+      "source": "rtf1",
+      "pages": "4–44",
+      "guide": "Distingue estructura del espacio aéreo, clase ATS y zona geográfica UAS: son capas distintas. Las clases A–E son controladas; F y G, no controladas. La existencia de un servicio de información no convierte por sí sola un espacio en controlado.\nAIP contiene información aeronáutica estructurada en GEN, ENR y AD; enmiendas y suplementos la actualizan. NOTAM difunde cambios y peligros cuyo conocimiento oportuno importa al vuelo. Consulta validez, horario, límites laterales y verticales.\nEl RD 517/2024 establece zonas generales por defensa, infraestructuras, entorno urbano, aeródromos y espacio controlado/FIZ. Pueden solaparse: cumplir una capa no elimina las demás. ENAIRE Drones ayuda a identificarlas, pero la ausencia de bloqueo en el mapa del fabricante no es una autorización.\nPara coordinar, justifica el lugar, facilita datos de operador, aeronaves, geometría y horario, y acuerda las medidas con todas las partes afectadas. La falta de respuesta no autoriza el vuelo. Conserva las evidencias y comprueba las condiciones vigentes el día de la actividad.",
+      "count": 49
+    },
+    {
+      "id": "radio.2",
+      "course": "radio",
+      "title": "Ondas de radio y comunicaciones UAS",
+      "source": "rtf2",
+      "pages": "3–34",
+      "guide": "Un sistema de comunicaciones conecta fuente, transmisor, canal, receptor y destino. Los obstáculos, interferencias y condiciones de propagación afectan a la calidad. Las bandas de uso común no garantizan disponibilidad ni permiten cualquier potencia.\nEnlace ascendente: órdenes hacia la aeronave. Descendente: telemetría y datos de la carga útil. Vídeo y mando pueden compartir infraestructura, pero perder una imagen no demuestra por sí solo que se haya perdido C2, ni recibir vídeo garantiza un control fiable.\nRLOS y BRLOS se refieren a visibilidad radioeléctrica; VLOS y BVLOS, a alcance visual. Telefonía móvil o satélite pueden ampliar conectividad, pero añaden latencia, dependencia del servicio y requisitos de autorización.\nDRI emite identificación local; no es un sistema de control de tráfico. Conoce las funciones de la emisora, sus límites de recorrido y curvas de mando. La prioridad de mensajes pone socorro antes de urgencia y ambas antes del tráfico ordinario.",
+      "count": 32
+    },
+    {
+      "id": "radio.3",
+      "course": "radio",
+      "title": "Radiotelefonía y fraseología estándar",
+      "source": "rtf3",
+      "pages": "3–36",
+      "guide": "Identifica primero a quién llamas y después quién eres. En el primer contacto UAS incorpora «no tripulado». Prepara el mensaje, escucha antes de pulsar PTT, habla con ritmo claro y libera el pulsador al terminar.\nAlfabeto fonético y números reducen ambigüedades. La hora se expresa en UTC; normalmente bastan los minutos si no existe confusión. Para cifras y canales hay convenciones específicas: no inventes abreviaturas.\nColacionar significa repetir el mensaje o la parte exigida para comprobar su recepción. ROGER/RECIBIDO no significa «sí» ni sustituye una colación; WILCO/COMPRENDIDO incluye la intención de cumplir, pero tampoco sustituye una colación obligatoria.\nUsa fraseología normalizada; cuando no exista una expresión adecuada, utiliza lenguaje claro, breve e inequívoco. Un permiso de puesta en marcha o «adelante» para transmitir no es autorización de despegue.",
+      "count": 73
+    },
+    {
+      "id": "radio.4",
+      "course": "radio",
+      "title": "Procedimientos de radio",
+      "source": "rtf4",
+      "pages": "4–44",
+      "guide": "Practica verificación de radio, distintivos, colaciones, cambios de frecuencia y fallo de comunicaciones. La escala de legibilidad es 1 ilegible, 2 legible a veces, 3 con dificultad, 4 legible y 5 perfectamente legible.\nUna autorización para poner en marcha no permite entrar o despegar de una pista. Las instrucciones críticas deben colacionarse. Usa indicativos sin ambigüedad y no abrevies por iniciativa propia antes de que la estación terrestre lo haga en condiciones permitidas.\nSi falla la radio ATS, aplica el procedimiento coordinado, comprueba equipo/frecuencia y utiliza los medios alternativos previstos. En aeronaves equipadas, 7600 identifica fallo de radio. La pérdida de radio ATS es distinta de perder C2.\nPara operar con ENAIRE, distingue coordinación del EARO, solicitud de la actividad y actuación el día del vuelo. El proveedor puede ser otro: compruébalo en la información oficial. El plan de vuelo, cuando proceda, debe activarse y cerrarse.",
+      "count": 96
+    },
+    {
+      "id": "radio.5",
+      "course": "radio",
+      "title": "Socorro, urgencia y emergencias",
+      "source": "rtf5",
+      "pages": "3–14",
+      "guide": "MAYDAY identifica socorro: peligro grave o inminente que exige ayuda inmediata. PAN PAN identifica urgencia: afecta a la seguridad, pero no exige esa ayuda inmediata. La señal se repite preferiblemente tres veces al comenzar la primera llamada.\nIncluye destinatario si es posible, indicativo, naturaleza del problema, intención, posición/altura y cualquier dato útil. Comunica con claridad y preserva el control de la aeronave. Normalmente se mantiene la frecuencia donde comenzó el intercambio; 121,5 MHz es la frecuencia internacional VHF de emergencia.\nEl resto de estaciones limita transmisiones para no interferir y ayuda si es necesario. Al resolverse, comunica la cancelación; el fin del tráfico de socorro y del silencio radio se anuncian conforme al procedimiento.\nEl FTS, paracaídas, corte de motores u otros medios se usan según el sistema y el ERP. No todos son recuperables ni reducen el riesgo de la misma forma.",
+      "count": 15
+    },
+    {
+      "id": "radio.6",
+      "course": "radio",
+      "title": "Fraseología específica UAS",
+      "source": "rtf6",
+      "pages": "3–12",
+      "guide": "El UAS comparte el espacio aéreo y las reglas de comunicación con otras aeronaves. En el primer contacto con ATS se identifica como «no tripulado». Describe de forma inequívoca la ubicación, altura y actividad acordadas.\nPractica tres contextos: sin ATS en espacio no controlado; con AFIS en espacio no controlado; con ATC en espacio controlado. Distingue los mensajes internos del equipo de las comunicaciones con ATS.\nEl curso propone órdenes internas como ZONA ESTÉRIL, ARMADO, MANUAL, CONTINGENCIA y ACTIVACIÓN DEL PLAN DE EMERGENCIA. Deben tener un significado compartido en el briefing. La radio ayuda a coordinar acciones, pero no certifica por sí sola que la zona esté libre.",
+      "count": 15
+    },
+    {
+      "id": "radio.7",
+      "course": "radio",
+      "title": "Planes de vuelo UAS · FPL",
+      "source": "rtf7",
+      "pages": "3–7",
+      "guide": "El FPL comunica a ATS una operación planificada. En el procedimiento estudiado se utiliza ICARO XXI con la función de planes de vuelo habilitada y se presenta entre 120 horas y 60 minutos antes de la EOBT, siempre en UTC. La obligación de presentarlo depende de la operación y del procedimiento aplicable.\nEl indicativo del ítem 7 debe identificar el vuelo. Para lugares sin designador, la guía UAS utiliza ZZZZ y detalle en el ítem 18; la ruta o polígono se describe conforme a las instrucciones de la guía. Los ítems 18 y 19 aportan información complementaria y de contacto.\nAceptación y activación son pasos distintos: el inicio real se comunica por el medio previsto a ARO. Al acabar hay que cerrar el plan. Si no se vuela, se cancela; un retraso o un cambio debe comunicarse con el mensaje correspondiente.\nConsulta la guía ENAIRE y AIP ENR 1.10 vigentes antes de presentar un plan real. Aquí se entrena el procedimiento docente, sin enviar solicitudes ni planes.",
+      "count": 16
+    },
+    {
+      "id": "a1.1",
+      "course": "a1",
+      "title": "Seguridad aérea",
+      "source": "a1",
+      "pages": "Seguridad aérea",
+      "guide": "Planifica para evitar daños a personas, aeronaves y bienes. El tamaño del UAS no elimina los riesgos. Distingue persona participante, no participante y concentración de personas.\nMantén vigilancia visual, usa las instrucciones del fabricante y detén la operación cuando las condiciones dejen de ser seguras. La presencia de otra aeronave requiere evitar cualquier conflicto. Un observador ayuda, pero no elimina la responsabilidad del piloto.",
+      "count": 9
+    },
+    {
+      "id": "a1.2",
+      "course": "a1",
+      "title": "Restricciones del espacio aéreo",
+      "source": "a1",
+      "pages": "Restricciones del espacio aéreo",
+      "guide": "Consulta las zonas geográficas de UAS, AIP y NOTAM antes del vuelo. Una zona puede imponer prohibiciones, límites o coordinación. Varias restricciones pueden solaparse.\nNo confundas el mapa o desbloqueo del fabricante con una habilitación legal. La altura general de abierta se refiere al punto más próximo del terreno. Las excepciones y zonas locales deben comprobarse por separado.",
+      "count": 7
+    },
+    {
+      "id": "a1.3",
+      "course": "a1",
+      "title": "Reglamentación de la aviación",
+      "source": "a1",
+      "pages": "Concepto normativo",
+      "guide": "La categoría abierta comprende A1, A2 y A3; no son tres clases de aeronave. Las etiquetas C0–C6 describen conformidad técnica. El Reglamento 2019/947 regula operaciones y pilotos; el 2019/945, requisitos de producto.\nA1/A3 prepara al piloto para las operaciones correspondientes; no sustituye el registro del operador. Se debe registrar el operador cuando concurra un supuesto exigido, por ejemplo un UAS no juguete con sensor capaz de captar datos personales.\nA3 exige, entre otras condiciones, separación de al menos 150 m de zonas residenciales, comerciales, industriales o recreativas. El vuelo abierto es VLOS y no autoriza operaciones autónomas en las que no puedas intervenir. Consulta en el material oficial excepciones y requisitos por clase.",
+      "count": 12
+    },
+    {
+      "id": "a1.4",
+      "course": "a1",
+      "title": "Limitaciones del rendimiento humano",
+      "source": "a1",
+      "pages": "Factores humanos",
+      "guide": "Comprueba descanso, enfermedad, medicamentos, alcohol, estrés y distracciones. El piloto debe estar en condiciones de actuar de forma segura.\nLa visión tiene limitaciones: distancias, contraste, sol y oscuridad dificultan la detección. Mantén consciencia del estado de la aeronave, entorno y posibles cambios, y evita concentrarte únicamente en la imagen de la cámara.",
+      "count": 5
+    },
+    {
+      "id": "a1.5",
+      "course": "a1",
+      "title": "Procedimientos operacionales",
+      "source": "a1",
+      "pages": "Procedimientos operacionales",
+      "guide": "Antes del vuelo, inspecciona aeronave, hélices, baterías, carga y entorno; verifica la configuración de seguridad y los modos de control. Consulta las instrucciones del modelo.\nDurante el vuelo, vigila evolución meteorológica, personas, tráfico y energía. Después, desarma de forma segura, inspecciona y registra incidencias. No reanudes tras un golpe sin comprobar posibles daños.",
+      "count": 6
+    },
+    {
+      "id": "a1.6",
+      "course": "a1",
+      "title": "Conocimiento general de los UAS",
+      "source": "a1",
+      "pages": "Conocimiento general del UAS",
+      "guide": "Un UAS integra la aeronave y los medios de control. Aprende qué mide cada sensor y qué ocurre cuando se pierde GNSS o C2. No todos los modelos responden igual.\nMasa, centro de gravedad, batería, hélices y condiciones ambientales afectan al rendimiento. La autonomía anunciada se obtiene bajo condiciones particulares; una misión real puede disponer de menos margen.",
+      "count": 8
+    },
+    {
+      "id": "a1.7",
+      "course": "a1",
+      "title": "Privacidad y protección de datos",
+      "source": "a1",
+      "pages": "Privacidad y protección de datos",
+      "guide": "Una imagen o ubicación puede ser dato personal si identifica o hace identificable a alguien. Planifica para recoger solo lo necesario y respeta las obligaciones que resulten aplicables.\nNo confundas permiso aeronáutico con permiso para captar o publicar imágenes. Evalúa finalidad, base jurídica, información a las personas, conservación y protección de los datos. Las excepciones domésticas no cubren automáticamente cualquier grabación o difusión.",
+      "count": 5
+    },
+    {
+      "id": "a1.8",
+      "course": "a1",
+      "title": "Seguros",
+      "source": "a1",
+      "pages": "Seguros",
+      "guide": "Un seguro de responsabilidad civil responde según su póliza frente a daños a terceros. No es lo mismo que cobertura de daños propios, robo o reparación del dron.\nVerifica cuándo es obligatorio por la categoría y tipo de operación, sus límites, exclusiones, ámbito territorial y vigencia. No todas las operaciones abiertas tienen idéntica obligación; específica exige la cobertura que corresponda. Una póliza no autoriza una operación prohibida.",
+      "count": 5
+    },
+    {
+      "id": "a1.9",
+      "course": "a1",
+      "title": "Protección frente a actos ilícitos",
+      "source": "a1",
+      "pages": "Protección",
+      "guide": "Protege accesos al UAS, mando, cuentas y archivos. Mantén software y configuraciones conforme al fabricante; controla quién puede manipular el equipo y acceder a los datos.\nDistingue seguridad operacional de protección frente a interferencia o acceso no autorizado. No compartas credenciales ni el código secreto de verificación del registro. Ante indicios de manipulación, no vueles hasta evaluar y resolver el problema.",
+      "count": 5
+    },
+    {
+      "id": "a2.1",
+      "course": "a2",
+      "title": "Meteorología",
+      "source": "a2",
+      "pages": "Syllabus y capítulo Meteorología",
+      "guide": "Viento, temperatura, humedad, visibilidad y densidad afectan tanto a la aeronave como al piloto. Aprende los mecanismos: fricción y obstáculos producen turbulencia, calentamiento desigual origina corrientes térmicas y brisas, y la saturación favorece condensación o niebla.\nLa meteorología aeronáutica emplea nudos, hPa y UTC. Lee la dirección como procedencia del viento. La presión estándar al nivel del mar es aproximadamente 1013,25 hPa, y la temperatura ISA 15 °C; no son las condiciones reales de todos los días.\nCompara previsión y observación de la zona. El regreso contra viento puede consumir mucho más tiempo y energía; conserva margen. Una batería fría o demasiado caliente puede rendir mal aunque indique carga elevada.",
+      "count": 84
+    },
+    {
+      "id": "a2.2",
+      "course": "a2",
+      "title": "Rendimiento de vuelo del UAS",
+      "source": "a2",
+      "pages": "Syllabus y capítulo Rendimiento",
+      "guide": "La masa y la posición del centro de gravedad influyen en estabilidad, control y consumo. Respeta MTOM y límites del fabricante, asegura la carga útil y considera si se desplaza durante el vuelo.\nLos ejes de movimiento son alabeo (longitudinal), cabeceo (transversal) y guiñada (vertical). Ala fija, multirrotor e híbrido consiguen fuerzas y momentos de maneras distintas; no extrapoles su comportamiento.\nEn baterías, una celda LiPo convencional suele ser 3,7 V nominal y 4,2 V cargada. Son referencias para esa química, no valores universales de todas las baterías. Serie suma voltaje y paralelo suma Ah; Wh = V × Ah. Sigue los límites de carga, almacenamiento y descarga del fabricante.",
+      "count": 73
+    },
+    {
+      "id": "a2.3",
+      "course": "a2",
+      "title": "Mitigaciones del riesgo en tierra",
+      "source": "a2",
+      "pages": "Syllabus y capítulo Riesgo en tierra",
+      "guide": "En A2 se utiliza C2 y no se sobrevuelan personas no participantes. La distancia horizontal general mínima es 30 m; puede reducirse hasta 5 m con modo lento activo y evaluación de las condiciones requeridas.\nEl modo de baja velocidad C2 limita la velocidad a 3 m/s. El criterio 1:1 que utiliza el material docente relaciona separación horizontal y altura: como referencia conservadora, no acercarse lateralmente más que la altura de vuelo, respetando además el mínimo aplicable.\nEvalúa obstáculos, viento, exposición de personas y lugares de despegue/aterrizaje. Un paracaídas o protector es una mitigación técnica, no un permiso de sobrevuelo. En España también se aplican las condiciones de zonas geográficas, incluido entorno urbano.",
+      "count": 35
+    }
+  ],
+  "courses": {
+    "a1": {
+      "name": "A1/A3",
+      "label": "Categoría abierta",
+      "desc": "La base para pilotar UAS",
+      "exam": 40,
+      "minutes": 40,
+      "source": "openExam",
+      "needs": "Formación y examen online oficiales AESA. La aplicación es apoyo de estudio."
+    },
+    "a2": {
+      "name": "A2",
+      "label": "Categoría abierta",
+      "desc": "Vuelo cerca de personas con C2",
+      "exam": 30,
+      "minutes": 30,
+      "source": "openExam",
+      "needs": "A1/A3 y declaración de autoformación práctica antes del examen A2."
+    },
+    "sts": {
+      "name": "STS",
+      "label": "Escenarios estándar europeos",
+      "desc": "Preparación teórica STS-01 y STS-02",
+      "exam": 40,
+      "minutes": 40,
+      "source": "stsExam",
+      "needs": "A1/A3 como base. La formación práctica se acredita por escenario; teoría y requisitos del operador son independientes."
+    },
+    "radio": {
+      "name": "Radiofonista",
+      "label": "Comunicaciones UAS",
+      "desc": "Curso actualizado · 7 capítulos",
+      "exam": 40,
+      "minutes": 40,
+      "source": "radioExam",
+      "needs": "El curso y examen oficiales se completan en AESA. Para la habilitación aplicable hay requisitos prácticos y lingüísticos adicionales."
+    }
+  },
+  "audit": [
+    {
+      "source": "public1",
+      "status": "Muestra visible revisada",
+      "detail": "La página anuncia 65 preguntas, pero la muestra recuperada no permite verificar todo el banco. Se detectaron respuestas defectuosas sobre STS/VLOS y responsabilidades. Se adaptan solo conceptos contrastados, con redacción propia."
+    },
+    {
+      "source": "public2",
+      "status": "Selección contrastada",
+      "detail": "Preguntas públicas de radiotelefonía y requisitos. Se contrastan conceptos con el RD y el curso AESA 2026; no se presume que sean preguntas del banco interno oficial."
+    },
+    {
+      "source": "public3",
+      "status": "Material antiguo filtrado",
+      "detail": "Incluye reglas transitorias y duplicaciones. No se incorpora su batería completa ni se mantienen como vigentes las reglas históricas de aeronaves sin clase."
+    },
+    {
+      "source": "public4",
+      "status": "Catálogo localizado",
+      "detail": "Se localizaron tests gratuitos y premium de los cuatro itinerarios. Se incluye el enlace para consulta; no se copia el contenido premium ni se afirma haber verificado el banco completo."
+    },
+    {
+      "source": "public5",
+      "status": "Ejemplo ambiguo corregido",
+      "detail": "La muestra incluye una supuesta frecuencia universal de aproximación. Se reemplaza por un caso propio cuya respuesta exige consultar la frecuencia publicada o asignada."
+    },
+    {
+      "source": "legacy",
+      "status": "192 preguntas aportadas revisadas",
+      "detail": "Se conserva el contenido aportado con IDs estables. Se precisan CG/punto neutro, masa de carga útil, condiciones de ascenso, baterías y procedimientos de turbulencia. Se separan del A2 las preguntas de repaso A1/A3 y las suplementarias."
+    }
+  ],
+  "phonetic": [
+    [
+      "A",
+      "Alfa"
+    ],
+    [
+      "B",
+      "Bravo"
+    ],
+    [
+      "C",
+      "Charlie"
+    ],
+    [
+      "D",
+      "Delta"
+    ],
+    [
+      "E",
+      "Echo"
+    ],
+    [
+      "F",
+      "Foxtrot"
+    ],
+    [
+      "G",
+      "Golf"
+    ],
+    [
+      "H",
+      "Hotel"
+    ],
+    [
+      "I",
+      "India"
+    ],
+    [
+      "J",
+      "Juliett"
+    ],
+    [
+      "K",
+      "Kilo"
+    ],
+    [
+      "L",
+      "Lima"
+    ],
+    [
+      "M",
+      "Mike"
+    ],
+    [
+      "N",
+      "November"
+    ],
+    [
+      "O",
+      "Oscar"
+    ],
+    [
+      "P",
+      "Papa"
+    ],
+    [
+      "Q",
+      "Quebec"
+    ],
+    [
+      "R",
+      "Romeo"
+    ],
+    [
+      "S",
+      "Sierra"
+    ],
+    [
+      "T",
+      "Tango"
+    ],
+    [
+      "U",
+      "Uniform"
+    ],
+    [
+      "V",
+      "Victor"
+    ],
+    [
+      "W",
+      "Whiskey"
+    ],
+    [
+      "X",
+      "X-ray"
+    ],
+    [
+      "Y",
+      "Yankee"
+    ],
+    [
+      "Z",
+      "Zulu"
+    ]
+  ],
+  "phrases": [
+    [
+      "AFIRMO / AFFIRM",
+      "Respuesta afirmativa",
+      "31"
+    ],
+    [
+      "NEGATIVO / NEGATIVE",
+      "Respuesta negativa, permiso no concedido o dato incorrecto",
+      "34"
+    ],
+    [
+      "RECIBIDO / ROGER",
+      "Recepción completa del mensaje anterior, sin sustituir una colación",
+      "35"
+    ],
+    [
+      "COMPRENDIDO / WILCO",
+      "Mensaje entendido e intención de proceder conforme a él",
+      "32"
+    ],
+    [
+      "COLACIONE / READ BACK",
+      "Petición de repetir el mensaje recibido o su parte indicada",
+      "32"
+    ],
+    [
+      "REPITA / SAY AGAIN",
+      "Petición de retransmitir lo que no se ha recibido bien",
+      "35"
+    ],
+    [
+      "REPITO / I SAY AGAIN",
+      "Introducción de una repetición hecha por quien transmite",
+      "35"
+    ],
+    [
+      "CORRECCIÓN / CORRECTION",
+      "Aviso de error seguido de la versión corregida",
+      "33"
+    ],
+    [
+      "ESPERE / STAND BY",
+      "Petición de esperar a una nueva llamada",
+      "33"
+    ],
+    [
+      "IMPOSIBLE / UNABLE",
+      "Indicación de que no puede cumplirse la instrucción o solicitud",
+      "34"
+    ],
+    [
+      "LLAME A / CONTACT",
+      "Instrucción de establecer contacto con otra estación",
+      "34"
+    ],
+    [
+      "ESCUCHE / MONITOR",
+      "Instrucción de escuchar una frecuencia",
+      "33"
+    ],
+    [
+      "MANTENGA / MAINTAIN",
+      "Instrucción de continuar con las condiciones especificadas",
+      "34"
+    ],
+    [
+      "NOTIFIQUE / REPORT",
+      "Petición de aportar la información indicada",
+      "34"
+    ],
+    [
+      "CONFIRME / CONFIRM",
+      "Petición de verificar un dato o la correcta recepción",
+      "32"
+    ],
+    [
+      "COMPRUEBE / CHECK",
+      "Petición de examinar un sistema o procedimiento",
+      "32"
+    ],
+    [
+      "ANULE / DISREGARD",
+      "Indicación de ignorar la transmisión indicada",
+      "31"
+    ],
+    [
+      "CANCELE / CANCEL",
+      "Anulación de la autorización anterior",
+      "32"
+    ],
+    [
+      "NUEVA AUTORIZACIÓN / RECLEARED",
+      "Modificación que sustituye la autorización anterior o una parte",
+      "34"
+    ],
+    [
+      "AUTORIZADO / CLEARED",
+      "Permiso para proceder bajo condiciones determinadas",
+      "31"
+    ],
+    [
+      "SOLICITO / REQUEST",
+      "Introducción de una petición de información o autorización",
+      "36"
+    ],
+    [
+      "HABLE MÁS DESPACIO / SPEAK SLOWER",
+      "Petición de reducir el ritmo de transmisión",
+      "33"
+    ],
+    [
+      "DOS VECES CADA PALABRA / WORDS TWICE",
+      "Solicitud o aviso de repetir palabras por comunicación difícil",
+      "33"
+    ],
+    [
+      "SEPARACIÓN / BREAK",
+      "Separación entre partes de un mensaje",
+      "35"
+    ],
+    [
+      "SEPARACIÓN, SEPARACIÓN / BREAK BREAK",
+      "Separación entre mensajes para distintas aeronaves",
+      "35"
+    ],
+    [
+      "CÓMO ME RECIBE / HOW DO YOU READ",
+      "Petición de informar de la calidad de recepción",
+      "32"
+    ]
+  ],
+  "abbreviations": [
+    [
+      "A/A",
+      "Aire a aire"
+    ],
+    [
+      "A/G",
+      "Aire a tierra"
+    ],
+    [
+      "ABV",
+      "Por encima de"
+    ],
+    [
+      "AFT",
+      "Después de"
+    ],
+    [
+      "AGL",
+      "Sobre el nivel del terreno"
+    ],
+    [
+      "AMSL",
+      "Sobre el nivel medio del mar"
+    ],
+    [
+      "AFIS",
+      "Servicio de información de vuelo de aeródromo"
+    ],
+    [
+      "AFISO",
+      "Operador del servicio de información de vuelo de aeródromo"
+    ],
+    [
+      "AIS",
+      "Servicio de información aeronáutica"
+    ],
+    [
+      "AIP",
+      "Publicación de información aeronáutica"
+    ],
+    [
+      "AIC",
+      "Circular de información aeronáutica"
+    ],
+    [
+      "ATC",
+      "Control de tránsito aéreo"
+    ],
+    [
+      "ATCO",
+      "Controlador de tránsito aéreo"
+    ],
+    [
+      "ATS",
+      "Servicios de tránsito aéreo"
+    ],
+    [
+      "ATIS",
+      "Servicio automático de información terminal"
+    ],
+    [
+      "ATZ",
+      "Zona de tránsito de aeródromo"
+    ],
+    [
+      "CTR",
+      "Zona de control"
+    ],
+    [
+      "CTA",
+      "Área de control"
+    ],
+    [
+      "TMA",
+      "Área de control terminal"
+    ],
+    [
+      "AWY",
+      "Aerovía"
+    ],
+    [
+      "ARO",
+      "Oficina de notificación de los servicios de tránsito aéreo"
+    ],
+    [
+      "ARP",
+      "Punto de referencia de aeródromo"
+    ],
+    [
+      "FATO",
+      "Área de aproximación final y de despegue"
+    ],
+    [
+      "FIC",
+      "Centro de información de vuelo"
+    ],
+    [
+      "FIR",
+      "Región de información de vuelo"
+    ],
+    [
+      "VFR",
+      "Reglas de vuelo visual"
+    ],
+    [
+      "IFR",
+      "Reglas de vuelo por instrumentos"
+    ],
+    [
+      "VMC",
+      "Condiciones meteorológicas de vuelo visual"
+    ],
+    [
+      "IMC",
+      "Condiciones meteorológicas de vuelo por instrumentos"
+    ],
+    [
+      "VLOS",
+      "Dentro del alcance visual"
+    ],
+    [
+      "BVLOS",
+      "Más allá del alcance visual"
+    ],
+    [
+      "BRLOS",
+      "Más allá de la visibilidad directa de radio"
+    ],
+    [
+      "C2",
+      "Mando y control"
+    ],
+    [
+      "DAA",
+      "Detectar y evitar"
+    ],
+    [
+      "DEP",
+      "Salida"
+    ],
+    [
+      "ARR",
+      "Llegada"
+    ],
+    [
+      "DEST",
+      "Destino"
+    ],
+    [
+      "ETA",
+      "Hora prevista de llegada"
+    ],
+    [
+      "ATA",
+      "Hora real de llegada"
+    ],
+    [
+      "EOBT",
+      "Hora prevista de fuera calzos o inicio según procedimiento"
+    ],
+    [
+      "FPL",
+      "Plan de vuelo presentado"
+    ],
+    [
+      "DLA",
+      "Mensaje de retraso"
+    ],
+    [
+      "CHG",
+      "Mensaje de modificación"
+    ],
+    [
+      "CNL",
+      "Mensaje de cancelación"
+    ],
+    [
+      "QNH",
+      "Ajuste altimétrico referido al nivel medio del mar"
+    ],
+    [
+      "QFE",
+      "Ajuste altimétrico referido a la elevación del aeródromo o umbral aplicable"
+    ],
+    [
+      "FL",
+      "Nivel de vuelo"
+    ],
+    [
+      "SFC",
+      "Superficie"
+    ],
+    [
+      "RWY",
+      "Pista"
+    ],
+    [
+      "TWY",
+      "Calle de rodaje"
+    ],
+    [
+      "THR",
+      "Umbral"
+    ],
+    [
+      "VAC",
+      "Carta de aproximación visual"
+    ],
+    [
+      "RVR",
+      "Alcance visual en pista"
+    ],
+    [
+      "METAR",
+      "Informe meteorológico ordinario de aeródromo"
+    ],
+    [
+      "SPECI",
+      "Informe meteorológico especial de aeródromo"
+    ],
+    [
+      "TAF",
+      "Pronóstico de aeródromo"
+    ],
+    [
+      "PIB",
+      "Boletín de información previa al vuelo"
+    ],
+    [
+      "UTC",
+      "Tiempo universal coordinado"
+    ],
+    [
+      "H24",
+      "Servicio continuo de día y de noche"
+    ],
+    [
+      "SAR",
+      "Búsqueda y salvamento"
+    ],
+    [
+      "INCERFA",
+      "Fase de incertidumbre"
+    ],
+    [
+      "ALERFA",
+      "Fase de alerta"
+    ],
+    [
+      "DETRESFA",
+      "Fase de socorro"
+    ],
+    [
+      "SSR",
+      "Radar secundario de vigilancia"
+    ],
+    [
+      "VHF",
+      "Muy alta frecuencia"
+    ],
+    [
+      "UHF",
+      "Ultra alta frecuencia"
+    ],
+    [
+      "SATCOM",
+      "Comunicaciones por satélite"
+    ],
+    [
+      "GNSS",
+      "Sistema global de navegación por satélite"
+    ],
+    [
+      "IMU",
+      "Unidad de medición inercial"
+    ],
+    [
+      "TEM",
+      "Gestión de amenazas y errores"
+    ],
+    [
+      "PIC",
+      "Piloto al mando"
+    ]
+  ]
+}
