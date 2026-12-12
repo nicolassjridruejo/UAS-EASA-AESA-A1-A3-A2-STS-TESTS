@@ -1,0 +1,51 @@
+/* Flight Deck: keep all navigation reachable and the test distraction-free. */
+.deck,#drill{background:linear-gradient(112deg,#112630,#0a141e 82%);color:#eaf5fa;border:1px solid #28424c;border-radius:14px;padding:clamp(16px,2vw,26px);margin:14px 0;overflow-wrap:anywhere}
+#drill{margin:auto;max-height:88dvh;width:min(560px,94vw)}
+#drill::backdrop{background:#020811db}
+.deck .brief,.deck summary,#drill summary{line-height:1.55;padding-block:9px}
+.deck summary,#drill summary{cursor:pointer;color:#c5dbe5}
+.deck .actions,#drill .actions,.stages{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.stages span{border-bottom:2px solid #53869a;padding:6px;flex:auto;background:#182e38}
+.stages b{display:block;font-size:1.4rem}
+.deck input{max-width:100%;width:auto}
+.deck code{white-space:normal;word-break:break-all}
+body:not([data-view=practice]) #courseHeading,body[data-view=quiz] #sidebar,body[data-view=quiz] #tabs,body[data-view=quiz] #notice,body[data-view=quiz] #uasd-root,body[data-view=quiz] header,body[data-view=reader] #uasd-root{display:none!important}
+body[data-view=quiz] .shell{display:block;max-width:850px;margin:auto;padding-top:12px}
+#courseHeading .launch{position:relative;z-index:7;margin-top:12px;min-height:44px}
+#courseHeading{display:block;border-radius:16px;isolation:isolate}
+#courseHeading .hero-drone{display:block!important}
+.quizcard .answer{min-height:54px;border-radius:10px;line-height:1.45}
+.quizcard .quizbody h2{line-height:1.28}
+#view .stat,#view .card,#view .quizcard{border-radius:12px}
+#tabs button:focus-visible,button:focus-visible{outline:2px solid currentColor;outline-offset:-3px}
+@media screen and (max-width:760px){
+ body{padding-bottom:calc(118px + env(safe-area-inset-bottom))}
+ body[data-view=quiz]{padding-bottom:10px}
+ #courseHeading{min-height:230px;padding:16px 14px 64px;margin-bottom:10px}
+ #courseHeading>.hero-copy{width:100%;padding:0;pointer-events:none}
+ #courseHeading .muted,#courseHeading .headingmeta .chip:last-child{display:none}
+ #courseHeading .eyebrow{font-size:.76rem}
+ #courseHeading h1{font-size:clamp(1.7rem,8vw,2.4rem)}
+ #courseHeading .headingmeta{max-width:64%}
+ #courseHeading .chip{font-size:.76rem}
+ #courseHeading:before{background:linear-gradient(90deg,#081218f7 0%,#081218d4 29%,#08121833 69%,transparent),linear-gradient(0deg,#081218 0%,transparent 35%);pointer-events:none}
+ #courseHeading .scene-viewport{inset:0}
+ #courseHeading .scene-expand{top:12px;right:9px;font-size:.64rem}
+ #courseHeading .scene-controls{z-index:8;bottom:7px;left:8px;right:8px}
+ #courseHeading .scene-controls button{min-height:38px}
+ body #tabs{position:fixed;inset:auto 0 0;z-index:500;display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr));background:#0b161f;border-top:1px solid #335262;padding:4px 3px calc(5px + env(safe-area-inset-bottom));margin:0;gap:0;overflow:visible!important}
+ body #tabs button{display:grid;place-items:center;gap:3px;padding:6px 0!important;min-width:0!important;font-size:clamp(.72rem,3.2vw,.87rem);text-transform:none;letter-spacing:0;border:0}
+ #tabs button:before{content:'⌂';font:20px/1 system-ui}
+ #tabs button:nth-child(2):before{content:'▤'}
+ #tabs button:nth-child(3):before{content:'?'}
+ #tabs button:nth-child(4):before{content:'↗'}
+ #tabs button:nth-child(5):before{content:'≡'}
+ body #uasd-root{bottom:calc(75px + env(safe-area-inset-bottom))}
+ #uasd-root .uasd-orb{transform:scale(.7);transform-origin:bottom right}
+ #uasd-root .uasd-panel{max-height:calc(100dvh - 180px)}
+ body #toast{bottom:90px}
+ #sidebar #courses{display:grid;grid-template-columns:1fr .7fr .8fr 1.55fr;gap:2px}
+ #courses .coursebtn{min-width:0;padding:9px 2px}
+ #courses .coursebtn b{font-size:clamp(.81rem,3.7vw,1.05rem);white-space:nowrap}
+}
+@media(prefers-reduced-motion:reduce){*,*:after,*:before{animation:none!important;transition:none!important}}

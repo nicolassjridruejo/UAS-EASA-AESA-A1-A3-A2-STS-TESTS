@@ -1,0 +1,71 @@
+[
+  {
+    "ids": [
+      "A2-004",
+      "A2-158"
+    ],
+    "source": "a2",
+    "page": 33,
+    "anchor": "isobaras",
+    "note": "Cada curva conecta lugares de igual presión reducida al nivel del mar. La temperatura y la humedad son magnitudes distintas."
+  },
+  {
+    "ids": [
+      "A2-027",
+      "A2-164"
+    ],
+    "source": "a2",
+    "page": 41,
+    "anchor": "inversión térmica",
+    "note": "En la capa de inversión el aire de arriba está más caliente. No se diagnostica por la velocidad del viento ni por la presión."
+  },
+  {
+    "ids": [
+      "A2-028",
+      "A2-167"
+    ],
+    "source": "a2",
+    "page": 43,
+    "anchor": "punto de rocío",
+    "note": "Se busca la temperatura a la que el vapor alcanza la saturación, no una velocidad, una presión ni la máxima diaria."
+  },
+  {
+    "ids": [
+      "A2-110",
+      "A2-111"
+    ],
+    "source": "a2",
+    "page": 16,
+    "anchor": "30 m",
+    "note": "El mínimo general en A2 es 30 m. Con baja velocidad y tras evaluar la situación se puede reducir hasta 5 m. No es una autorización automática."
+  },
+  {
+    "ids": [
+      "A1-3-005"
+    ],
+    "source": "open",
+    "url": "https://www.seguridadaerea.gob.es/es/node/1524",
+    "where": "AESA · Categoría abierta · Subcategoría A3",
+    "note": "Los 150 m se miden horizontalmente respecto de las zonas indicadas, no en altura sobre el terreno."
+  },
+  {
+    "ids": [
+      "STS-1-003",
+      "STS-1-010",
+      "STS-1-011"
+    ],
+    "source": "specific",
+    "url": "https://www.seguridadaerea.gob.es/es/node/1526",
+    "where": "AESA · Categoría específica · Escenarios estándar europeos",
+    "note": "STS-01 combina C5 y VLOS; STS-02 combina C6 y BVLOS en entorno escasamente poblado. Ambos requieren zona terrestre controlada. Un A2 o ampliar la zona no sustituye la clase exigida."
+  },
+  {
+    "ids": [
+      "RADIO-1-002"
+    ],
+    "source": "sera",
+    "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02012R0923-20250501#page=40",
+    "where": "Reglamento 923/2012 · SERA.6001 · letra a), punto 1 · clase A",
+    "note": "«Clase A. Solo se permiten vuelos IFR». Ni la masa del UAS ni disponer de radio convierten un vuelo VFR en IFR."
+  }
+]

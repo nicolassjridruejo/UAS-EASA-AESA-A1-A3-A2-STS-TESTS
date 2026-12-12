@@ -6,6 +6,8 @@ on:
     paths:
       - 'index.source.xz.b64'
       - 'app/**'
+      - 'src/**'
+      - 'tests/**'
       - 'scripts/prepare_html.py'
       - 'build.gradle'
       - 'settings.gradle'
@@ -21,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
-      HAS_RELEASE_SIGNING: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' && secrets.ANDROID_KEYSTORE_PASSWORD != '' && secrets.ANDROID_KEY_ALIAS != '' && secrets.ANDROID_KEY_PASSWORD != '' }}
+      HAS_RELEASE_SIGNING: ${{ github.ref_name == github.event.repository.default_branch && secrets.ANDROID_KEYSTORE_BASE64 != '' && secrets.ANDROID_KEYSTORE_PASSWORD != '' && secrets.ANDROID_KEY_ALIAS != '' && secrets.ANDROID_KEY_PASSWORD != '' }}
     steps:
       - name: Checkout project
         uses: actions/checkout@v4
@@ -41,10 +43,19 @@ jobs:
           if [ ! -x "$SDKMANAGER" ]; then SDKMANAGER="$(command -v sdkmanager)"; fi
           yes | "$SDKMANAGER" --licenses >/dev/null || true
           "$SDKMANAGER" 'platforms;android-35' 'build-tools;35.0.0'
+      - name: Check legacy migrations, exam composition and answer bias
+        run: node tests/engine.cjs
       - name: Rebuild offline HTML with AESA manuals
         run: |
           python3 -m pip install --disable-pip-version-check pypdf==6.10.0
           python3 scripts/prepare_html.py
+      - name: Verify assembled scripts
+        run: node tests/assembled.cjs
+      - name: Standalone HTML
+        uses: actions/upload-artifact@v4
+        with:
+          name: Aula-UAS-HTML
+          path: Aula-UAS.html
       - name: Build APK
         run: gradle --no-daemon :app:assembleDebug
       - name: Verify packaged application
@@ -52,15 +63,17 @@ jobs:
         run: |
           APK="app/build/outputs/apk/debug/app-debug.apk"
           unzip -t "$APK"
+          unzip -p "$APK" assets/index.html > "$RUNNER_TEMP/packaged.html"
+          cmp "$RUNNER_TEMP/packaged.html" app/src/main/assets/index.html
           for path in assets/index.html assets/renders/multirotor.webp assets/renders/vtol.webp assets/renders/radio.webp assets/assistant/uas-assistant.js assets/assistant/uas-assistant-adapter.js assets/assistant/uas-assistant.css assets/assistant/dragonfly-v02-visual.js assets/assistant/assets/idle.webp assets/assistant/assets/scan.webp assets/assistant/assets/explain.webp assets/assistant/assets/celebrate.webp; do
             unzip -Z1 "$APK" | grep -Fx "$path"
           done
-          unzip -p "$APK" assets/index.html | grep -Fq 'Ver fuente, ubicación y pasaje'
-          unzip -p "$APK" assets/index.html | grep -Fq 'aula_uas_progress_v4'
-          unzip -p "$APK" assets/index.html | grep -Fq 'window.UAS_ASSISTANT_BOOTSTRAP='
-          unzip -p "$APK" assets/index.html | grep -Fq '/assistant/dragonfly-v02-visual.js'
+          grep < "$RUNNER_TEMP/packaged.html" -Fq 'Ver fuente, ubicación y pasaje'
+          grep < "$RUNNER_TEMP/packaged.html" -Fq 'aula_uas_progress_v4'
+          grep < "$RUNNER_TEMP/packaged.html" -Fq 'window.UAS_ASSISTANT_BOOTSTRAP='
+          grep < "$RUNNER_TEMP/packaged.html" -Fq '/assistant/dragonfly-v02-visual.js'
           unzip -p "$APK" assets/assistant/uas-assistant-adapter.js | grep -Fq "V='0.2.0'"
-          "$ANDROID_SDK_ROOT/build-tools/35.0.0/aapt" dump badging "$APK" | grep -Fq "versionCode='8' versionName='8.0'"
+          "$ANDROID_SDK_ROOT/build-tools/35.0.0/aapt" dump badging "$APK" | grep -Fq "versionCode='9' versionName='9.0'"
       - name: Prepare download
         shell: bash
         run: |
@@ -87,6 +100,11 @@ jobs:
         if: env.HAS_RELEASE_SIGNING == 'true'
         shell: bash
         run: |
+          SIGN="$ANDROID_SDK_ROOT/build-tools/35.0.0/apksigner"
+          signature() { "$SIGN" verify --print-certs "$1" | sed -n 's/^Signer #1 certificate SHA-256 digest: //p'; }
+          BEFORE="$(signature Aula-UAS.apk)"
+          AFTER="$(signature app/build/outputs/apk/release/app-release.apk)"
+          test -n "$BEFORE" && test "$BEFORE" = "$AFTER" || { echo "Firma distinta. Distribución bloqueada."; exit 1; }
           cp app/build/outputs/apk/release/app-release.apk Aula-UAS.apk
           sha256sum Aula-UAS.apk > Aula-UAS.apk.sha256
           git config user.name github-actions[bot]
@@ -116,3 +134,4 @@ jobs:
           path: app/build/outputs/apk/release/app-release.apk
           if-no-files-found: error
           retention-days: 30
+
