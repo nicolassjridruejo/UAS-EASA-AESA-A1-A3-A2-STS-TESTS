@@ -67,5 +67,545 @@
     "url": "https://eur-lex.europa.eu/legal-content/ES/TXT/PDF/?uri=CELEX%3A02012R0923-20250501#page=40",
     "where": "Reglamento 923/2012 · SERA.6001 · letra a), punto 1 · clase A",
     "note": "«Clase A. Solo se permiten vuelos IFR». Ni la masa del UAS ni disponer de radio convierten un vuelo VFR en IFR."
+  },
+  {
+    "ids": [
+      "A2-001",
+      "A2-002"
+    ],
+    "page": 33,
+    "source": "a2",
+    "anchor": "presión normal",
+    "note": "La referencia del curso al nivel del mar es 1013 mb, numéricamente equivalentes a hPa."
+  },
+  {
+    "ids": [
+      "A2-003",
+      "A2-159"
+    ],
+    "page": 33,
+    "source": "a2",
+    "anchor": "muy juntas",
+    "note": "En distancias iguales, más líneas de igual presión implican mayor gradiente; es un indicio, no una medición directa del viento."
+  },
+  {
+    "ids": [
+      "A2-005",
+      "A2-142"
+    ],
+    "page": 28,
+    "source": "a2",
+    "anchor": "diferencias de presiones",
+    "note": "El gradiente impulsa el aire hacia las bajas presiones. La dirección real puede desviarse."
+  },
+  {
+    "ids": [
+      "A2-009",
+      "A2-012",
+      "A2-152"
+    ],
+    "page": 31,
+    "source": "a2",
+    "anchor": "mecánica",
+    "note": "Los obstáculos alteran el flujo; no hace falta calentamiento solar ni el paso de otra aeronave."
+  },
+  {
+    "ids": [
+      "A2-014",
+      "A2-153"
+    ],
+    "page": 31,
+    "source": "a2",
+    "anchor": "convectiva",
+    "note": "El aire en contacto con suelo caliente asciende. Se distingue del efecto de los obstáculos."
+  },
+  {
+    "ids": [
+      "A2-154"
+    ],
+    "page": 31,
+    "source": "a2",
+    "anchor": "estela",
+    "note": "El movimiento de la aeronave deja vórtices tras ella."
+  },
+  {
+    "ids": [
+      "A2-013",
+      "A2-155",
+      "A2-156"
+    ],
+    "page": 32,
+    "source": "a2",
+    "anchor": "turbulencia fuerte",
+    "note": "La diferencia clave es si se mantiene el control. En la fuerte puede perderse y aparecer daño estructural."
+  },
+  {
+    "ids": [
+      "A2-021",
+      "A2-022",
+      "A2-166"
+    ],
+    "page": 42,
+    "source": "a2",
+    "anchor": "sobrecalentarse",
+    "note": "Hay dos efectos diferentes: menor densidad del aire y riesgo térmico en la batería."
+  },
+  {
+    "ids": [
+      "A2-024",
+      "A2-165"
+    ],
+    "page": 42,
+    "source": "a2",
+    "anchor": "autonomía",
+    "note": "El frío puede reducir la duración del vuelo. Para la batería se aplican los límites del fabricante."
+  },
+  {
+    "ids": [
+      "A2-031",
+      "A2-168"
+    ],
+    "page": 44,
+    "source": "a2",
+    "anchor": "distancia horizontal",
+    "note": "Es un alcance horizontal de identificación, no la altura de nubes."
+  },
+  {
+    "ids": [
+      "A2-035",
+      "A2-171"
+    ],
+    "page": 49,
+    "source": "a2",
+    "anchor": "predicciones",
+    "note": "El piloto debe obtener la información previa; AEMET es una de las fuentes indicadas."
+  },
+  {
+    "ids": [
+      "A2-046",
+      "A2-161"
+    ],
+    "page": 36,
+    "source": "a2",
+    "anchor": "borrasca",
+    "note": "En el hemisferio norte se asocia a baja presión y circulación antihoraria."
+  },
+  {
+    "ids": [
+      "A2-160"
+    ],
+    "page": 35,
+    "source": "a2",
+    "anchor": "anticiclón",
+    "note": "Las altas presiones suelen favorecer estabilidad, no garantizan buena visibilidad."
+  },
+  {
+    "ids": [
+      "A2-146",
+      "A2-147",
+      "A2-148"
+    ],
+    "page": 29,
+    "source": "a2",
+    "anchor": "horizonte",
+    "note": "El rumbo expresa procedencia: este 90°, sur 180°, oeste 270°. SE y NW están a mitad de sus respectivos cuadrantes."
+  },
+  {
+    "ids": [
+      "A2-150",
+      "A2-151"
+    ],
+    "page": 30,
+    "source": "a2",
+    "anchor": "barba de menor",
+    "note": "Cada triángulo suma 50 kt, una barba larga 10 kt y una corta 5 kt."
+  },
+  {
+    "ids": [
+      "A2-163"
+    ],
+    "page": 40,
+    "source": "a2",
+    "anchor": "nivel del mar",
+    "note": "Se pregunta por el modelo estándar ISA, no por una observación local."
+  },
+  {
+    "ids": [
+      "A2-169"
+    ],
+    "page": 45,
+    "source": "a2",
+    "anchor": "alcance visual",
+    "note": "El RVR se refiere a la pista, no al alcance de una señal."
+  },
+  {
+    "ids": [
+      "RADIO-3-017"
+    ],
+    "page": 17,
+    "source": "rtf3",
+    "anchor": "A Alfa",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra A. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-018"
+    ],
+    "page": 17,
+    "source": "rtf3",
+    "anchor": "B Bravo",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra B. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-019"
+    ],
+    "page": 17,
+    "source": "rtf3",
+    "anchor": "C Charlie",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra C. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-020"
+    ],
+    "page": 17,
+    "source": "rtf3",
+    "anchor": "D Delta",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra D. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-021"
+    ],
+    "page": 17,
+    "source": "rtf3",
+    "anchor": "E Echo",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra E. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-022"
+    ],
+    "page": 17,
+    "source": "rtf3",
+    "anchor": "F Foxtrot",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra F. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-023"
+    ],
+    "page": 17,
+    "source": "rtf3",
+    "anchor": "G Golf",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra G. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-024"
+    ],
+    "page": 17,
+    "source": "rtf3",
+    "anchor": "H Hotel",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra H. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-025"
+    ],
+    "page": 17,
+    "source": "rtf3",
+    "anchor": "I India",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra I. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-026"
+    ],
+    "page": 17,
+    "source": "rtf3",
+    "anchor": "J Juliett",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra J. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-027"
+    ],
+    "page": 17,
+    "source": "rtf3",
+    "anchor": "K Kilo",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra K. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-028"
+    ],
+    "page": 17,
+    "source": "rtf3",
+    "anchor": "L Lima",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra L. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-029"
+    ],
+    "page": 17,
+    "source": "rtf3",
+    "anchor": "M Mike",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra M. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-030"
+    ],
+    "page": 18,
+    "source": "rtf3",
+    "anchor": "N November",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra N. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-031"
+    ],
+    "page": 18,
+    "source": "rtf3",
+    "anchor": "O Oscar",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra O. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-032"
+    ],
+    "page": 18,
+    "source": "rtf3",
+    "anchor": "P Papá",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra P. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-033"
+    ],
+    "page": 18,
+    "source": "rtf3",
+    "anchor": "Q Quebec",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra Q. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-034"
+    ],
+    "page": 18,
+    "source": "rtf3",
+    "anchor": "R Romeo",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra R. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-035"
+    ],
+    "page": 18,
+    "source": "rtf3",
+    "anchor": "S Sierra",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra S. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-036"
+    ],
+    "page": 18,
+    "source": "rtf3",
+    "anchor": "T Tango",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra T. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-037"
+    ],
+    "page": 18,
+    "source": "rtf3",
+    "anchor": "U Uniform",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra U. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-038"
+    ],
+    "page": 18,
+    "source": "rtf3",
+    "anchor": "V Victor",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra V. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-039"
+    ],
+    "page": 18,
+    "source": "rtf3",
+    "anchor": "W Whiskey",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra W. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-040"
+    ],
+    "page": 18,
+    "source": "rtf3",
+    "anchor": "X X-ray",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra X. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-041"
+    ],
+    "page": 18,
+    "source": "rtf3",
+    "anchor": "Y Yankee",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra Y. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "RADIO-3-042"
+    ],
+    "page": 18,
+    "source": "rtf3",
+    "anchor": "Z Zulu",
+    "note": "Tabla del alfabeto fonético: busca la fila de la letra Z. La última columna indica su pronunciación."
+  },
+  {
+    "ids": [
+      "WX-B15"
+    ],
+    "page": 30,
+    "source": "a2",
+    "anchor": "barba de menor",
+    "note": "0 triángulos × 50 + 1 barbas largas × 10 + 1 cortas × 5 = 15 kt. No cuentes el eje."
+  },
+  {
+    "ids": [
+      "WX-B25"
+    ],
+    "page": 30,
+    "source": "a2",
+    "anchor": "barba de menor",
+    "note": "0 triángulos × 50 + 2 barbas largas × 10 + 1 cortas × 5 = 25 kt. No cuentes el eje."
+  },
+  {
+    "ids": [
+      "WX-B35"
+    ],
+    "page": 30,
+    "source": "a2",
+    "anchor": "barba de menor",
+    "note": "0 triángulos × 50 + 3 barbas largas × 10 + 1 cortas × 5 = 35 kt. No cuentes el eje."
+  },
+  {
+    "ids": [
+      "WX-B55"
+    ],
+    "page": 30,
+    "source": "a2",
+    "anchor": "barba de menor",
+    "note": "1 triángulos × 50 + 0 barbas largas × 10 + 1 cortas × 5 = 55 kt. No cuentes el eje."
+  },
+  {
+    "ids": [
+      "WX-B60"
+    ],
+    "page": 30,
+    "source": "a2",
+    "anchor": "barba de menor",
+    "note": "1 triángulos × 50 + 1 barbas largas × 10 + 0 cortas × 5 = 60 kt. No cuentes el eje."
+  },
+  {
+    "ids": [
+      "WX-B65"
+    ],
+    "page": 30,
+    "source": "a2",
+    "anchor": "barba de menor",
+    "note": "1 triángulos × 50 + 1 barbas largas × 10 + 1 cortas × 5 = 65 kt. No cuentes el eje."
+  },
+  {
+    "ids": [
+      "WX-B70"
+    ],
+    "page": 30,
+    "source": "a2",
+    "anchor": "barba de menor",
+    "note": "1 triángulos × 50 + 2 barbas largas × 10 + 0 cortas × 5 = 70 kt. No cuentes el eje."
+  },
+  {
+    "ids": [
+      "WX-B75"
+    ],
+    "page": 30,
+    "source": "a2",
+    "anchor": "barba de menor",
+    "note": "1 triángulos × 50 + 2 barbas largas × 10 + 1 cortas × 5 = 75 kt. No cuentes el eje."
+  },
+  {
+    "ids": [
+      "A3-Z15"
+    ],
+    "url": "https://www.seguridadaerea.gob.es/es/node/1524",
+    "where": "AESA · Categoría abierta · A3",
+    "note": "Se compara la distancia horizontal con 150 m: 150 − 15 = 135 m. El cálculo no evalúa los demás requisitos."
+  },
+  {
+    "ids": [
+      "A3-Z25"
+    ],
+    "url": "https://www.seguridadaerea.gob.es/es/node/1524",
+    "where": "AESA · Categoría abierta · A3",
+    "note": "Se compara la distancia horizontal con 150 m: 150 − 25 = 125 m. El cálculo no evalúa los demás requisitos."
+  },
+  {
+    "ids": [
+      "A3-Z40"
+    ],
+    "url": "https://www.seguridadaerea.gob.es/es/node/1524",
+    "where": "AESA · Categoría abierta · A3",
+    "note": "Se compara la distancia horizontal con 150 m: 150 − 40 = 110 m. El cálculo no evalúa los demás requisitos."
+  },
+  {
+    "ids": [
+      "A3-Z65"
+    ],
+    "url": "https://www.seguridadaerea.gob.es/es/node/1524",
+    "where": "AESA · Categoría abierta · A3",
+    "note": "Se compara la distancia horizontal con 150 m: 150 − 65 = 85 m. El cálculo no evalúa los demás requisitos."
+  },
+  {
+    "ids": [
+      "A3-Z80"
+    ],
+    "url": "https://www.seguridadaerea.gob.es/es/node/1524",
+    "where": "AESA · Categoría abierta · A3",
+    "note": "Se compara la distancia horizontal con 150 m: 150 − 80 = 70 m. El cálculo no evalúa los demás requisitos."
+  },
+  {
+    "ids": [
+      "A3-Z120"
+    ],
+    "url": "https://www.seguridadaerea.gob.es/es/node/1524",
+    "where": "AESA · Categoría abierta · A3",
+    "note": "Se compara la distancia horizontal con 150 m: 150 − 120 = 30 m. El cálculo no evalúa los demás requisitos."
+  },
+  {
+    "ids": [
+      "A3-Z145"
+    ],
+    "url": "https://www.seguridadaerea.gob.es/es/node/1524",
+    "where": "AESA · Categoría abierta · A3",
+    "note": "Se compara la distancia horizontal con 150 m: 150 − 145 = 5 m. El cálculo no evalúa los demás requisitos."
+  },
+  {
+    "ids": [
+      "A3-Z170"
+    ],
+    "url": "https://www.seguridadaerea.gob.es/es/node/1524",
+    "where": "AESA · Categoría abierta · A3",
+    "note": "Se compara la distancia horizontal con 150 m: 150 − 170 = 20 m. El cálculo no evalúa los demás requisitos."
   }
 ]

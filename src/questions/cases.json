@@ -1,0 +1,370 @@
+[
+  {
+    "id": "WX-B15",
+    "topics": [
+      "a2.1",
+      "sts.6"
+    ],
+    "group": "wind-barbs",
+    "concept": "Lectura de barbas",
+    "q": "Parte 1 · ¿Qué velocidad indica el símbolo de viento?",
+    "plot": 15,
+    "ans": "15 kt",
+    "wrongs": [
+      "10 kt",
+      "20 kt",
+      "25 kt"
+    ],
+    "exp": "0 triángulos × 50 + 1 barbas largas × 10 + 1 cortas × 5 = 15 kt. No cuentes el eje.",
+    "sources": [
+      "a2"
+    ],
+    "pages": "30",
+    "family": "general",
+    "origin": "own"
+  },
+  {
+    "id": "WX-B25",
+    "topics": [
+      "a2.1",
+      "sts.6"
+    ],
+    "group": "wind-barbs",
+    "concept": "Lectura de barbas",
+    "q": "Parte 2 · ¿Qué velocidad indica el símbolo de viento?",
+    "plot": 25,
+    "ans": "25 kt",
+    "wrongs": [
+      "10 kt",
+      "15 kt",
+      "20 kt"
+    ],
+    "exp": "0 triángulos × 50 + 2 barbas largas × 10 + 1 cortas × 5 = 25 kt. No cuentes el eje.",
+    "sources": [
+      "a2"
+    ],
+    "pages": "30",
+    "family": "general",
+    "origin": "own"
+  },
+  {
+    "id": "WX-B35",
+    "topics": [
+      "a2.1",
+      "sts.6"
+    ],
+    "group": "wind-barbs",
+    "concept": "Lectura de barbas",
+    "q": "Parte 3 · ¿Qué velocidad indica el símbolo de viento?",
+    "plot": 35,
+    "ans": "35 kt",
+    "wrongs": [
+      "30 kt",
+      "40 kt",
+      "45 kt"
+    ],
+    "exp": "0 triángulos × 50 + 3 barbas largas × 10 + 1 cortas × 5 = 35 kt. No cuentes el eje.",
+    "sources": [
+      "a2"
+    ],
+    "pages": "30",
+    "family": "general",
+    "origin": "own"
+  },
+  {
+    "id": "WX-B55",
+    "topics": [
+      "a2.1",
+      "sts.6"
+    ],
+    "group": "wind-barbs",
+    "concept": "Lectura de barbas",
+    "q": "Parte 4 · ¿Qué velocidad indica el símbolo de viento?",
+    "plot": 55,
+    "ans": "55 kt",
+    "wrongs": [
+      "40 kt",
+      "50 kt",
+      "60 kt"
+    ],
+    "exp": "1 triángulos × 50 + 0 barbas largas × 10 + 1 cortas × 5 = 55 kt. No cuentes el eje.",
+    "sources": [
+      "a2"
+    ],
+    "pages": "30",
+    "family": "general",
+    "origin": "own"
+  },
+  {
+    "id": "WX-B60",
+    "topics": [
+      "a2.1",
+      "sts.6"
+    ],
+    "group": "wind-barbs",
+    "concept": "Lectura de barbas",
+    "q": "Parte 5 · ¿Qué velocidad indica el símbolo de viento?",
+    "plot": 60,
+    "ans": "60 kt",
+    "wrongs": [
+      "55 kt",
+      "65 kt",
+      "75 kt"
+    ],
+    "exp": "1 triángulos × 50 + 1 barbas largas × 10 + 0 cortas × 5 = 60 kt. No cuentes el eje.",
+    "sources": [
+      "a2"
+    ],
+    "pages": "30",
+    "family": "general",
+    "origin": "own"
+  },
+  {
+    "id": "WX-B65",
+    "topics": [
+      "a2.1",
+      "sts.6"
+    ],
+    "group": "wind-barbs",
+    "concept": "Lectura de barbas",
+    "q": "Parte 6 · ¿Qué velocidad indica el símbolo de viento?",
+    "plot": 65,
+    "ans": "65 kt",
+    "wrongs": [
+      "50 kt",
+      "60 kt",
+      "70 kt"
+    ],
+    "exp": "1 triángulos × 50 + 1 barbas largas × 10 + 1 cortas × 5 = 65 kt. No cuentes el eje.",
+    "sources": [
+      "a2"
+    ],
+    "pages": "30",
+    "family": "general",
+    "origin": "own"
+  },
+  {
+    "id": "WX-B70",
+    "topics": [
+      "a2.1",
+      "sts.6"
+    ],
+    "group": "wind-barbs",
+    "concept": "Lectura de barbas",
+    "q": "Parte 7 · ¿Qué velocidad indica el símbolo de viento?",
+    "plot": 70,
+    "ans": "70 kt",
+    "wrongs": [
+      "45 kt",
+      "55 kt",
+      "60 kt"
+    ],
+    "exp": "1 triángulos × 50 + 2 barbas largas × 10 + 0 cortas × 5 = 70 kt. No cuentes el eje.",
+    "sources": [
+      "a2"
+    ],
+    "pages": "30",
+    "family": "general",
+    "origin": "own"
+  },
+  {
+    "id": "WX-B75",
+    "topics": [
+      "a2.1",
+      "sts.6"
+    ],
+    "group": "wind-barbs",
+    "concept": "Lectura de barbas",
+    "q": "Parte 8 · ¿Qué velocidad indica el símbolo de viento?",
+    "plot": 75,
+    "ans": "75 kt",
+    "wrongs": [
+      "80 kt",
+      "85 kt",
+      "90 kt"
+    ],
+    "exp": "1 triángulos × 50 + 2 barbas largas × 10 + 1 cortas × 5 = 75 kt. No cuentes el eje.",
+    "sources": [
+      "a2"
+    ],
+    "pages": "30",
+    "family": "general",
+    "origin": "own"
+  },
+  {
+    "id": "A3-Z15",
+    "topics": [
+      "a1.3"
+    ],
+    "group": "a3-buffer",
+    "concept": "Distancia horizontal en A3",
+    "q": "En A3, el punto más cercano de la ruta queda a 15 m de una zona residencial. Si solo evalúas esa separación, ¿cuántos metros faltan para alcanzar el mínimo?",
+    "ans": "135 m",
+    "wrongs": [
+      "115 m",
+      "145 m",
+      "155 m"
+    ],
+    "exp": "Se compara la distancia horizontal con 150 m: 150 − 15 = 135 m. El cálculo no evalúa los demás requisitos.",
+    "sources": [
+      "reg"
+    ],
+    "pages": "UAS.OPEN.040(2)",
+    "family": "general",
+    "origin": "own"
+  },
+  {
+    "id": "A3-Z25",
+    "topics": [
+      "a1.3"
+    ],
+    "group": "a3-buffer",
+    "concept": "Distancia horizontal en A3",
+    "q": "En A3, el punto más cercano de la ruta queda a 25 m de una zona residencial. Si solo evalúas esa separación, ¿cuántos metros faltan para alcanzar el mínimo?",
+    "ans": "125 m",
+    "wrongs": [
+      "110 m",
+      "120 m",
+      "145 m"
+    ],
+    "exp": "Se compara la distancia horizontal con 150 m: 150 − 25 = 125 m. El cálculo no evalúa los demás requisitos.",
+    "sources": [
+      "reg"
+    ],
+    "pages": "UAS.OPEN.040(2)",
+    "family": "general",
+    "origin": "own"
+  },
+  {
+    "id": "A3-Z40",
+    "topics": [
+      "a1.3"
+    ],
+    "group": "a3-buffer",
+    "concept": "Distancia horizontal en A3",
+    "q": "En A3, el punto más cercano de la ruta queda a 40 m de una zona residencial. Si solo evalúas esa separación, ¿cuántos metros faltan para alcanzar el mínimo?",
+    "ans": "110 m",
+    "wrongs": [
+      "115 m",
+      "120 m",
+      "135 m"
+    ],
+    "exp": "Se compara la distancia horizontal con 150 m: 150 − 40 = 110 m. El cálculo no evalúa los demás requisitos.",
+    "sources": [
+      "reg"
+    ],
+    "pages": "UAS.OPEN.040(2)",
+    "family": "general",
+    "origin": "own"
+  },
+  {
+    "id": "A3-Z65",
+    "topics": [
+      "a1.3"
+    ],
+    "group": "a3-buffer",
+    "concept": "Distancia horizontal en A3",
+    "q": "En A3, el punto más cercano de la ruta queda a 65 m de una zona residencial. Si solo evalúas esa separación, ¿cuántos metros faltan para alcanzar el mínimo?",
+    "ans": "85 m",
+    "wrongs": [
+      "55 m",
+      "65 m",
+      "75 m"
+    ],
+    "exp": "Se compara la distancia horizontal con 150 m: 150 − 65 = 85 m. El cálculo no evalúa los demás requisitos.",
+    "sources": [
+      "reg"
+    ],
+    "pages": "UAS.OPEN.040(2)",
+    "family": "general",
+    "origin": "own"
+  },
+  {
+    "id": "A3-Z80",
+    "topics": [
+      "a1.3"
+    ],
+    "group": "a3-buffer",
+    "concept": "Distancia horizontal en A3",
+    "q": "En A3, el punto más cercano de la ruta queda a 80 m de una zona residencial. Si solo evalúas esa separación, ¿cuántos metros faltan para alcanzar el mínimo?",
+    "ans": "70 m",
+    "wrongs": [
+      "60 m",
+      "75 m",
+      "85 m"
+    ],
+    "exp": "Se compara la distancia horizontal con 150 m: 150 − 80 = 70 m. El cálculo no evalúa los demás requisitos.",
+    "sources": [
+      "reg"
+    ],
+    "pages": "UAS.OPEN.040(2)",
+    "family": "general",
+    "origin": "own"
+  },
+  {
+    "id": "A3-Z120",
+    "topics": [
+      "a1.3"
+    ],
+    "group": "a3-buffer",
+    "concept": "Distancia horizontal en A3",
+    "q": "En A3, el punto más cercano de la ruta queda a 120 m de una zona residencial. Si solo evalúas esa separación, ¿cuántos metros faltan para alcanzar el mínimo?",
+    "ans": "30 m",
+    "wrongs": [
+      "10 m",
+      "20 m",
+      "40 m"
+    ],
+    "exp": "Se compara la distancia horizontal con 150 m: 150 − 120 = 30 m. El cálculo no evalúa los demás requisitos.",
+    "sources": [
+      "reg"
+    ],
+    "pages": "UAS.OPEN.040(2)",
+    "family": "general",
+    "origin": "own"
+  },
+  {
+    "id": "A3-Z145",
+    "topics": [
+      "a1.3"
+    ],
+    "group": "a3-buffer",
+    "concept": "Distancia horizontal en A3",
+    "q": "En A3, el punto más cercano de la ruta queda a 145 m de una zona residencial. Si solo evalúas esa separación, ¿cuántos metros faltan para alcanzar el mínimo?",
+    "ans": "5 m",
+    "wrongs": [
+      "10 m",
+      "15 m",
+      "20 m"
+    ],
+    "exp": "Se compara la distancia horizontal con 150 m: 150 − 145 = 5 m. El cálculo no evalúa los demás requisitos.",
+    "sources": [
+      "reg"
+    ],
+    "pages": "UAS.OPEN.040(2)",
+    "family": "general",
+    "origin": "own"
+  },
+  {
+    "id": "A3-Z170",
+    "topics": [
+      "a1.3"
+    ],
+    "group": "a3-buffer",
+    "concept": "Distancia horizontal en A3",
+    "q": "En A3, el punto más cercano de la ruta queda a 170 m de una zona residencial. Si solo evalúas esa separación, ¿cuántos metros faltan para alcanzar el mínimo?",
+    "ans": "20 m",
+    "wrongs": [
+      "25 m",
+      "30 m",
+      "40 m"
+    ],
+    "exp": "Se compara la distancia horizontal con 150 m: 150 − 170 = 20 m. El cálculo no evalúa los demás requisitos.",
+    "sources": [
+      "reg"
+    ],
+    "pages": "UAS.OPEN.040(2)",
+    "family": "general",
+    "origin": "own"
+  }
+]

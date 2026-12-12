@@ -54,4 +54,20 @@ body[data-view=quiz] .shell{display:block;max-width:850px;margin:auto;padding-to
 #courseHeading .scene-viewport:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#081218f5 0%,#081218aa 36%,transparent 73%)}
 #courseHeading .scene-open .scene-expand{z-index:7}
 @media (max-width:760px){#courseHeading .scene-viewport:after{background:linear-gradient(90deg,#081218e0 0%,#08121877 37%,transparent 70%)}}
+@media screen and (max-width:760px){
+ body #tabs{padding-right:53px}
+ body #tabs button{font-size:clamp(.65rem,2.95vw,.83rem)}
+ body #uasd-root{bottom:calc(5px + env(safe-area-inset-bottom));right:3px}
+ #uasd-root .uasd-orb{animation:none!important;transform:scale(.52);transform-origin:bottom right}
+ #uasd-root .uasd-panel{bottom:64px;right:4px;max-height:calc(100dvh - 86px)}
+ #uasd-root .uasd-toast{bottom:68px;right:6px}
+ body #tabs{background:linear-gradient(90deg,#0b161f 85%,#10303b)}
+ #courseHeading .launch{font-size:.92rem;padding:10px 12px}
+ #courseHeading .scene-viewport:after{background:linear-gradient(90deg,#081218f0 0%,#08121899 37%,transparent 70%)}
+ #courseHeading .scene-expand{font-size:0}
+ #courseHeading .scene-expand:after{content:'⤢';font-size:1rem}
+ #courseHeading h1{font-size:clamp(1.55rem,7.3vw,2.4rem)}
+}
+.windplot{display:block;width:min(100%,360px);margin:10px auto 18px;background:#0b1b26;border-radius:12px}
+
 

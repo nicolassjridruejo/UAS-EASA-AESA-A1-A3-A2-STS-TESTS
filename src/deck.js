@@ -27,6 +27,15 @@ function reviewedSummary(){
  return `<section class="deck"><h2>Comprobación de fuentes</h2><p>${n} de ${DATA.questions.length} con referencia revisada individualmente. El resto ofrece orientación, no prueba documental verificada. El syllabus STS enumera objetivos; no siempre desarrolla las respuestas.</p>
  <details><summary>Identificación de los PDF · SHA-256</summary>${Object.values(MANUALS).map(d=>`<p>${esc(d.title)} · ${d.pages.length} págs.<br><code>${esc(d.sha256||'No integrado')}</code></p>`).join('')}</details></section>`;
 }
+function diagram(q){
+ if(!q.plot)return '';
+ const flags=Math.floor(q.plot/50),long=Math.floor(q.plot%50/10),short=q.plot%10/5;
+ let x=272,paths='';
+ if(flags){paths+='<path d="M272 78 L249 28 L231 78 Z" fill="currentColor"/>';x-=52;}
+ for(let i=0;i<long;i++,x-=26)paths+='<path d="M'+x+' 78 l-23 -50"/>';
+ if(short)paths+='<path d="M'+x+' 78 l-11.5 -25"/>';
+ return '<svg viewBox="0 0 330 108" class="windplot" role="img" aria-label="Viento: '+flags+' triángulos, '+long+' barbas largas, '+short+' cortas"><g stroke="currentColor" fill="none" stroke-width="4" stroke-linecap="round"><circle cx="55" cy="78" r="11"/><path d="M66 78 H272"/>'+paths+'</g></svg>';
+}
 function coaching(){
  const pool=currentPool(), m=metrics(pool);
  const direct=pool.filter(q=>state.studied[course]?.[q.id]).length;
@@ -56,7 +65,7 @@ function showDrill(audio=false){
  if(!el){el=document.createElement('dialog');el.id='drill';document.body.append(el);el.onclose=()=>window.speechSynthesis?.cancel();}
  const q=cards[cardIndex];
  el.innerHTML=`<p class="eyebrow">${audio?'Radio · Dictado':'Tarjetas · '+(cardIndex+1)+' / '+cards.length}</p>
- ${audio?'<p>Escucha el indicativo y escribe las cuatro letras, sin espacios.</p><button data-act="play">Reproducir</button> <input aria-label="Indicativo" id="callsign" maxlength="4" autocomplete="off"><button data-act="check">Comprobar</button><p id="voiceMsg" role="status"></p>':`<h2>${esc(q.q)}</h2><details><summary>Ver respuesta</summary><p>${esc(q.ans)}</p><p>${esc(q.exp)}</p>${sourceLinks(q)}</details><p class="small">Autoestudio · no cambia el progreso del test.</p>`}
+ ${audio?'<p>Escucha el indicativo y escribe las cuatro letras, sin espacios.</p><button data-act="play">Reproducir</button> <input aria-label="Indicativo" id="callsign" maxlength="4" autocomplete="off"><button data-act="check">Comprobar</button><p id="voiceMsg" role="status"></p>':`<h2>${esc(q.q)}</h2>${diagram(q)}<details><summary>Ver respuesta</summary><p>${esc(q.ans)}</p><p>${esc(q.exp)}</p>${sourceLinks(q)}</details><p class="small">Autoestudio · no cambia el progreso del test.</p>`}
  <div class="actions"><button data-act="endDrill">Cerrar</button><button class="primary" data-act="${audio?'listen':'another'}">${!audio&&cardIndex===cards.length-1?'Finalizar':'Siguiente'}</button></div>`;
  if(!el.open)el.showModal();
 }
