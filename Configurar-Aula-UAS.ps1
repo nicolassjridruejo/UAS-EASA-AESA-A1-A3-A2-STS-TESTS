@@ -34,8 +34,7 @@ function Setup {
     if (!(Test-Path $file)) {
         $again = Read-Host 'Repite la contrasena' -AsSecureString
         if ([System.Net.NetworkCredential]::new('', $again).Password -cne $plain) { throw 'No coinciden.' }
-        $rsa = [System.Security.Cryptography.RSA]::Create()
-        $rsa.KeySize = 3072
+        $rsa = [System.Security.Cryptography.RSACng]::new(3072)
         $req = [System.Security.Cryptography.X509Certificates.CertificateRequest]::new('CN=Aula UAS Release', $rsa, [System.Security.Cryptography.HashAlgorithmName]::SHA256, [System.Security.Cryptography.RSASignaturePadding]::Pkcs1)
         $cert = $req.CreateSelfSigned([DateTimeOffset]::UtcNow.AddDays(-1), [DateTimeOffset]::UtcNow.AddYears(40))
         $bytes = $cert.Export([System.Security.Cryptography.X509Certificates.X509ContentType]::Pfx, $plain)

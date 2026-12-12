@@ -13,6 +13,7 @@ on:
       - 'index.source.xz.b64'
       - 'app/**'
       - 'src/**'
+      - 'Configurar-Aula-UAS.ps1'
       - 'tests/**'
       - 'scripts/**'
       - 'build.gradle'
