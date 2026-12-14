@@ -1,0 +1,25 @@
+# ID | documento | página | texto que se busca | referencia
+RADIO-1-016|boe|26|dos o más zonas|RD 517/2024, art. 36.3
+RADIO-1-026|rtf1|31|CIDETRA|Zonas particulares · RD 517/2024, arts. 36 y 45
+RADIO-1-027|rtf1|31|servicios de U-space|Reglamento (UE) 2021/664 · definición de espacio U-space
+RADIO-1-042|boe|25|utilizar el castellano|RD 517/2024, art. 34.2
+RADIO-6-014|boe|34|No tripulado|RD 517/2024, art. 42.3
+A1-3-008|ear|27|automatic operation|GM1 al art. 2.17 del Reglamento (UE) 2019/947
+A2-158|a2|33|igual presión|Meteorología · isobaras
+A2-164|a2|41|aumenta con la altura|Meteorología · inversión térmica
+A2-167|a2|43|alcanza la saturación|Meteorología · condensación
+STS-1-017|ear|540|launch and recovery|UAS.STS-02.020(4)
+STS-5-002|ear|614|not more than 5 m/s|Reglamento (UE) 2019/945, anexo, parte 16.4
+STS-4-011|ear|540|more than 5 km|UAS.STS-02.020(3)
+STS-8-001|ear|25|only involved persons|Reglamento (UE) 2019/947, art. 2.21
+STS-8-005|ear|530|flight geography area|UAS.STS-01.020(1)(c)(i) · ejemplo en STS-01
+STS-8-006|ear|530|external limit(s) at least|UAS.STS-01.020(1)(c)(i) · STS-01
+STS-8-007|ear|530|Maximum height above ground|UAS.STS-01.020 · tabla de márgenes
+STS-8-008|ear|540|most likely to be travelled|UAS.STS-02.020(2)
+STS-8-009|ear|531|tether length plus|UAS.STS-01.020(1)(c)(ii)
+STS-8-013|ear|530|30 m 10 m 20 m|UAS.STS-01.020 · fila de 30 m
+STS-8-014|ear|530|60 m 15 m 30 m|UAS.STS-01.020 · fila de 60 m
+STS-8-015|ear|530|90 m 20 m 45 m|UAS.STS-01.020 · fila de 90 m
+STS-8-016|ear|530|120 m 25 m 60 m|UAS.STS-01.020 · fila de 120 m
+STS-8-017|ear|530|MTOM up to 10 kg|UAS.STS-01.020 · límite de la primera columna
+STS-8-018|ear|540|launch and recovery|UAS.STS-02.020(4)

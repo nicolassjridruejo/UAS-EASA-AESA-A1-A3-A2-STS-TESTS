@@ -5,3 +5,5 @@ local.properties
 app/src/main/assets/index.html
 *.iml
 .idea/
+
+__pycache__/

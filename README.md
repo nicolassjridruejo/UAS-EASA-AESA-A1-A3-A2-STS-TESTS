@@ -6,7 +6,22 @@ Aplicación Android de Aula UAS (A1/A3, A2, STS y Radiofonista UAS).
 
 [**Descargar Aula UAS para Android (.apk)**](https://github.com/nicolassjridruejo/UAS-EASA-AESA-A1-A3-A2-STS-TESTS/raw/refs/heads/ChatGPT-Connector/Aula-UAS.apk)
 
-**Versión pública actual:** Aula UAS 8.0 · Dragonfly v0.2 Lite.
+**Código 8.1 · Dragonfly v0.2 Lite.** El enlace apunta al último APK publicado con la firma de distribución. Si la firma no está configurada, conserva la versión previa.
+
+## Estudio con fuentes
+
+En **Temario** puedes buscar una frase, código o artículo en 16 documentos locales (1.203 páginas). Algunos cuadros y gráficos solo se ven en el PDF. La compilación de EASA está en inglés. Los enlaces al sitio del organismo sí necesitan conexión.
+
+En **Practicar → Casos con fuente** y **Preguntas → Casos con fuente** se accede a 36 casos originales. La app incluye 733 preguntas en total. Los 36 casos y otras 24 preguntas tienen un pasaje seleccionado por página y frase. Las demás conservan la referencia de la versión anterior o una coincidencia orientativa. Los casos con fuente se adaptan al perfil STS sin cambiar la ruta del simulacro.
+
+El portal de AESA anuncia A1/A3 Ed.12, pero la copia revisada indica Ed.09 (julio de 2024). Para comprobar cambios normativos consulta el BOE y EUR-Lex. El material es de estudio y los casos no proceden del examen oficial.
+
+## Mantenimiento y verificación
+
+- Las fuentes y sus huellas están en `study/sources.json`. Si cambia una edición se interrumpe la compilación para revisar las páginas afectadas. En local se puede usar `AULA_PDF_DIR` con las carpetas AESA, EASA y Normativa de la colección de estudio.
+- Las preguntas de `study/cases.psv` y las referencias de `study/anchors.psv` se validan en cada compilación. Se mantienen los ID anteriores y la clave local de progreso.
+- Con Python 3, pypdf 6.10.0 y Node 20+, ejecutar `python3 scripts/prepare_html.py` y después `node scripts/test-study.cjs`. Las pruebas cubren rutas, recuperación de sesiones y mínimos de aprobado.
+
 
 Descarga el archivo en tu teléfono, ábrelo e instala la aplicación. Android puede pedir permiso para instalar aplicaciones desde el navegador o el gestor de archivos usado.
 

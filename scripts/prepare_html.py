@@ -3,25 +3,14 @@ from pathlib import Path
 import base64
 import lzma
 import urllib.request
-import json
 from pypdf import PdfReader
 from io import BytesIO
+from study import SOURCES, fetch_document, inject, js
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "index.source.xz.b64"
 OUTPUT = ROOT / "app/src/main/assets/index.html"
-PDFS = {
-    "a1": "https://www.seguridadaerea.gob.es/sites/default/files/_Formacion.temario.completo.Ed12.pdf",
-    "a2": "https://www.seguridadaerea.gob.es/sites/default/files/FOR-UAS-P01-DT04_Ed.05_Formacion.Subcategoria.A2.pdf",
-    "sts": "https://www.seguridadaerea.gob.es/sites/default/files/Temario.examen.conocimientos.teoricos.Syllabus.pdf",
-    "rtf1": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt10_ed_02_curso_de_radiofonista_rtf_uas_aesa_cap_1.pdf",
-    "rtf2": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt11_ed_02_curso_de_radiofonista_rtf_uas_aesa_cap_2.pdf",
-    "rtf3": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt12_ed_02_curso_de_radiofonista_rtf_uas_aesa_cap_3.pdf",
-    "rtf4": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt13_ed_02_curso_de_radiofonista_rtf_uas_aesa_cap_4.pdf",
-    "rtf5": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt14_ed_02_curso_de_radiofonista_rtf_uas_aesa_cap_5.pdf",
-    "rtf6": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt15_ed_02_curso_de_radiofonista_rtf_uas_aesa_cap_6.pdf",
-    "rtf7": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt22_ed_01_curso_de_radiofonista_rtf_uas_aesa_cap_7.pdf",
-}
+
 RENDERS = {
     "quad": "renders/multirotor.webp",
     "vtol": "renders/vtol.webp",
@@ -118,9 +107,9 @@ def main():
             raise RuntimeError(f"Falta un recurso del asistente: {asset_path}")
     embeds = []
     manuals = {}
-    for pdf_id, url in PDFS.items():
+    for pdf_id, src in SOURCES.items():
         print(f"Descargando {pdf_id}...")
-        pdf = download(url)
+        pdf = fetch_document(pdf_id, download)
         encoded_pdf = base64.b64encode(pdf).decode("ascii")
         embeds.append(f'<script type="application/octet-stream" id="pdf-{pdf_id}">{encoded_pdf}</script>')
         reader = PdfReader(BytesIO(pdf))
@@ -128,14 +117,12 @@ def main():
         for page in reader.pages:
             text = (page.extract_text() or "").replace("\x00", "").strip()
             pages.append(text)
-        manuals[pdf_id] = {"title": None, "pages": pages}
+        manuals[pdf_id] = {"title": src["title"], "pages": pages}
     marker = 'const MANUALS='
     start = html.index(marker) + len(marker)
     end = html.index(';\n', start)
-    original = json.loads(html[start:end])
-    for key, item in manuals.items():
-        item["title"] = original[key]["title"]
-    html = html[:start] + json.dumps(manuals, ensure_ascii=False, separators=(",", ":")) + html[end:]
+    html = html[:start] + js(manuals) + html[end:]
+    html = inject(html, manuals)
     if "</body>" not in html:
         raise RuntimeError("HTML fuente no contiene </body>")
     visual_tag = '<script src="/assistant/dragonfly-v02-visual.js"></script>'

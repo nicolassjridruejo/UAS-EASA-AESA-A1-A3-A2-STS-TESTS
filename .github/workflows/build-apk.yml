@@ -6,7 +6,8 @@ on:
     paths:
       - 'index.source.xz.b64'
       - 'app/**'
-      - 'scripts/prepare_html.py'
+      - 'scripts/**'
+      - 'study/**'
       - 'build.gradle'
       - 'settings.gradle'
       - 'gradle.properties'
@@ -45,6 +46,8 @@ jobs:
         run: |
           python3 -m pip install --disable-pip-version-check pypdf==6.10.0
           python3 scripts/prepare_html.py
+      - name: Check study routes and backups
+        run: node scripts/test-study.cjs
       - name: Build APK
         run: gradle --no-daemon :app:assembleDebug
       - name: Verify packaged application
@@ -55,12 +58,12 @@ jobs:
           for path in assets/index.html assets/renders/multirotor.webp assets/renders/vtol.webp assets/renders/radio.webp assets/assistant/uas-assistant.js assets/assistant/uas-assistant-adapter.js assets/assistant/uas-assistant.css assets/assistant/dragonfly-v02-visual.js assets/assistant/assets/idle.webp assets/assistant/assets/scan.webp assets/assistant/assets/explain.webp assets/assistant/assets/celebrate.webp; do
             unzip -Z1 "$APK" | grep -Fx "$path"
           done
-          unzip -p "$APK" assets/index.html | grep -Fq 'Ver fuente, ubicación y pasaje'
-          unzip -p "$APK" assets/index.html | grep -Fq 'aula_uas_progress_v4'
-          unzip -p "$APK" assets/index.html | grep -Fq 'window.UAS_ASSISTANT_BOOTSTRAP='
-          unzip -p "$APK" assets/index.html | grep -Fq '/assistant/dragonfly-v02-visual.js'
-          unzip -p "$APK" assets/assistant/uas-assistant-adapter.js | grep -Fq "V='0.2.0'"
-          "$ANDROID_SDK_ROOT/build-tools/35.0.0/aapt" dump badging "$APK" | grep -Fq "versionCode='8' versionName='8.0'"
+          unzip -p "$APK" assets/index.html | grep -F 'Ver fuente, ubicación y pasaje' > /dev/null
+          unzip -p "$APK" assets/index.html | grep -F 'aula_uas_progress_v4' > /dev/null
+          unzip -p "$APK" assets/index.html | grep -F 'window.UAS_ASSISTANT_BOOTSTRAP=' > /dev/null
+          unzip -p "$APK" assets/index.html | grep -F '/assistant/dragonfly-v02-visual.js' > /dev/null
+          unzip -p "$APK" assets/assistant/uas-assistant-adapter.js | grep -F "V='0.2.0'" > /dev/null
+          "$ANDROID_SDK_ROOT/build-tools/35.0.0/aapt" dump badging "$APK" | grep -F "versionCode='9' versionName='8.1'"
       - name: Prepare download
         shell: bash
         run: |

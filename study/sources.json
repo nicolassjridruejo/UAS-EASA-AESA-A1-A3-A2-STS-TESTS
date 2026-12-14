@@ -1,0 +1,114 @@
+{
+  "a1": {
+    "title": "AESA · Curso A1/A3 · edición interna 09",
+    "url": "https://www.seguridadaerea.gob.es/sites/default/files/_Formacion.temario.completo.Ed12.pdf",
+    "path": "AESA/a1.pdf",
+    "pages": 161,
+    "sha256": "7d679d2d47a45b9a4ca509951fec1e8afb20f1ba9ed5df1bce2d2abbb3336f59"
+  },
+  "a2": {
+    "title": "AESA · Curso A2 · edición interna 06",
+    "url": "https://www.seguridadaerea.gob.es/sites/default/files/FOR-UAS-P01-DT04_Ed.05_Formacion.Subcategoria.A2.pdf",
+    "path": "AESA/a2.pdf",
+    "pages": 97,
+    "sha256": "f66801b26e50f5e4a4ce2dc6fbfbe1f920d0c83cc841dc57f6b670270c7d8a2d"
+  },
+  "rtf1": {
+    "title": "AESA · Radiofonista · capítulo 1",
+    "url": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt10_ed_02_curso_de_radiofonista_rtf_uas_aesa_cap_1.pdf",
+    "path": "AESA/rtf1.pdf",
+    "pages": 45,
+    "sha256": "a5b37aac2b916ee8c687cbf82a986a0b4d6f700ec7f41cd73deab3996d671082"
+  },
+  "rtf2": {
+    "title": "AESA · Radiofonista · capítulo 2",
+    "url": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt11_ed_02_curso_de_radiofonista_rtf_uas_aesa_cap_2.pdf",
+    "path": "AESA/rtf2.pdf",
+    "pages": 35,
+    "sha256": "fd905ed5f5b3bb0cb1aa8a8af5bdb61d266da09e56bc6472ef705ddd8865fa6a"
+  },
+  "rtf3": {
+    "title": "AESA · Radiofonista · capítulo 3",
+    "url": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt12_ed_02_curso_de_radiofonista_rtf_uas_aesa_cap_3.pdf",
+    "path": "AESA/rtf3.pdf",
+    "pages": 37,
+    "sha256": "88f81772744358101435bf13537313cf5038f990d0d8fc772fb65786388b668f"
+  },
+  "rtf4": {
+    "title": "AESA · Radiofonista · capítulo 4",
+    "url": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt13_ed_02_curso_de_radiofonista_rtf_uas_aesa_cap_4.pdf",
+    "path": "AESA/rtf4.pdf",
+    "pages": 45,
+    "sha256": "8ce676a452f1228f2e942544fe361ed3de0b4bddf00c2965b99b22a97eecc082"
+  },
+  "rtf5": {
+    "title": "AESA · Radiofonista · capítulo 5",
+    "url": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt14_ed_02_curso_de_radiofonista_rtf_uas_aesa_cap_5.pdf",
+    "path": "AESA/rtf5.pdf",
+    "pages": 15,
+    "sha256": "d3e73d296e449083f285ec2bb1736defedbec63a8df25c8dbb4f73766ed6c89b"
+  },
+  "rtf6": {
+    "title": "AESA · Radiofonista · capítulo 6",
+    "url": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt15_ed_02_curso_de_radiofonista_rtf_uas_aesa_cap_6.pdf",
+    "path": "AESA/rtf6.pdf",
+    "pages": 13,
+    "sha256": "1d5f56e410dc00c86541d7baf528b6c15d446d7afed440d96457a5284770d9b8"
+  },
+  "rtf7": {
+    "title": "AESA · Radiofonista · capítulo 7",
+    "url": "https://www.seguridadaerea.gob.es/sites/default/files/for-uas-p01-dt22_ed_01_curso_de_radiofonista_rtf_uas_aesa_cap_7.pdf",
+    "path": "AESA/rtf7.pdf",
+    "pages": 8,
+    "sha256": "286026fc714c5ca483ab415ba88260e18d9fe712e4ccdb79b743dff25049d69a"
+  },
+  "sts": {
+    "title": "AESA · Syllabus STS · edición 02",
+    "url": "https://www.seguridadaerea.gob.es/sites/default/files/Temario.examen.conocimientos.teoricos.Syllabus.pdf",
+    "path": "AESA/STS.pdf",
+    "pages": 12,
+    "sha256": "61a1432554fc6cde40a982b5b415c93f838faa3edff62cab32116bd48ec789d9"
+  },
+  "amc": {
+    "title": "AESA · Radiofonista · medios de cumplimiento",
+    "url": "https://www.seguridadaerea.gob.es/sites/default/files/FOR-UAS-P01-DT16%20Ed.04-FOR-UAS-AMC.Radiofonista.pdf",
+    "path": "AESA/Radio-AMC.pdf",
+    "pages": 11,
+    "sha256": "d325e0314d2bca2e92b3562e42eb6825e479139546aaa38e7652c989babe24bd"
+  },
+  "practicasts": {
+    "title": "AESA · Formación práctica STS",
+    "url": "https://www.seguridadaerea.gob.es/sites/default/files/FOR-UAS-P01-GU25_Ed_01_Guia_para_recibir_formacion_practica_en_los_STS_UE.pdf",
+    "path": "AESA/STS-formacion-practica.pdf",
+    "pages": 18,
+    "sha256": "2ef9eec5ba39c3ac993b34e63413947df70b9d9a8c5347490197945105672c80"
+  },
+  "practica": {
+    "title": "AESA · Autoformación práctica A2",
+    "url": "https://www.seguridadaerea.gob.es/sites/default/files/FOR-UAS-P01-GU07_Ed.02_Guia.competencias.autoformacion.A2.pdf",
+    "path": "AESA/A2-autopractica.pdf",
+    "pages": 5,
+    "sha256": "7beb3cdb45d30a653331feb9fb5179bc8fc5395795279b40eaecccebd1a72c91"
+  },
+  "boe": {
+    "title": "BOE · Real Decreto 517/2024 · texto consolidado",
+    "url": "https://www.boe.es/buscar/pdf/2024/BOE-A-2024-11377-consolidado.pdf",
+    "path": "Normativa/RD517-2024.pdf",
+    "pages": 71,
+    "sha256": "cc18ad6243f41cd726b1a12ab3be54880ebadbb0978c06ebf643c8d1b8ef6338"
+  },
+  "ear": {
+    "title": "EASA · Easy Access Rules UAS · junio 2026 · inglés",
+    "url": "https://www.easa.europa.eu/en/downloads/110913/en",
+    "path": "EASA/EAR-UAS.pdf",
+    "pages": 617,
+    "sha256": "55aea77c99be7c479ceaa265794a27477e61a5a551bdaea81146803c2927caa1"
+  },
+  "renew": {
+    "title": "AESA · Revalidación y renovación · GU23",
+    "url": "https://www.seguridadaerea.gob.es/sites/default/files/FOR-UAS-P01-GU23_Ed_02_Esquema_de_revalidacion_y_renovacion_de_la_formacion_A1A3__A2_y_STS_teorico.pdf",
+    "path": "AESA/Revalidacion.pdf",
+    "pages": 13,
+    "sha256": "499065e91d89b5a1e41dc138ce764cc51044ceb5f387dec81fbbee92d7af3f7b"
+  }
+}
